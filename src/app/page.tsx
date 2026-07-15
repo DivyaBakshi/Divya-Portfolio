@@ -261,7 +261,7 @@ export default function Home() {
           </li>
           <li><a href="#contact" className="nav-cta">Let's Connect</a></li>
         </ul>
-        <div className="hamburger" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
+        <div className={`hamburger ${mobileMenuOpen ? "active" : ""}`} onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
           <span></span><span></span><span></span>
         </div>
 
@@ -315,97 +315,100 @@ export default function Home() {
         <div className="hero-bg-shape"></div>
         <div className="hero-bg-shape2"></div>
         <div className="hero-container">
-          <div className="hero-left">
-          <p className="hero-eyebrow">Brand & Content Strategist</p>
-          <h1 className="hero-headline">
-            Building brands<br />
-            people <em>feel,</em><br />
-            remember &amp; engage with.
-          </h1>
-          <div className="hero-tags">
-            <span className="hero-tag">Brand Communication</span>
-            <span className="hero-tag">Social Media</span>
-            <span className="hero-tag">Content Strategy</span>
-            <span className="hero-tag">Digital Campaigns</span>
-            <span className="hero-tag">Audience Insights</span>
+          <div className="hero-header-group">
+            <p className="hero-eyebrow">Brand & Content Strategist</p>
+            <h1 className="hero-headline">
+              Building brands<br />
+              people <em>feel,</em><br />
+              remember &amp; engage with.
+            </h1>
           </div>
-          <p className="hero-para">Creative and strategic marketing professional blending storytelling, audience insight, and digital thinking to build meaningful brand experiences that resonate and last.</p>
-          <div className="hero-ctas">
-            <a href="#campaigns" className="btn-primary">View Campaign Stories</a>
-            <a href="#contact" className="btn-outline">Let's Connect</a>
-          </div>
-        </div>
 
-        <div className="hero-right">
-          <div className="collage">
-            {/* Portrait placeholder with the image saved in public/divya_portrait.jpg */}
-            <div className="collage-portrait">
-              <div 
-                className="collage-portrait-inner"
-                style={{
-                  backgroundImage: "url('/divya_portrait.jpg')",
-                  backgroundSize: "cover",
-                  backgroundPosition: "center",
-                  backgroundRepeat: "no-repeat"
-                }}
-              >
-              </div>
+          <div className="hero-content-group">
+            <div className="hero-tags">
+              <span className="hero-tag">Brand Communication</span>
+              <span className="hero-tag">Social Media</span>
+              <span className="hero-tag">Content Strategy</span>
+              <span className="hero-tag">Digital Campaigns</span>
+              <span className="hero-tag">Audience Insights</span>
             </div>
-
-            {/* Portrait label is placed here so it renders on top of the social card */}
-            <button className="portrait-label" type="button" aria-label="Brand Strategist — Divya Bakshi">
-              <span className="portrait-label-role" aria-hidden="true">Brand Strategist</span>
-              <span className="portrait-label-name" aria-hidden="true">Divya Bakshi</span>
-            </button>
-
-            {/* Analytics card */}
-            <div className="collage-card card-analytics">
-              <div className="card-label">Engagement Rate</div>
-              <div className="card-value">4.8%</div>
-              <div className="card-change">↑ 32% above benchmark</div>
-              <div className="mini-bar-chart">
-                <div className="mini-bar" style={{ height: "40%" }}></div>
-                <div className="mini-bar" style={{ height: "55%" }}></div>
-                <div className="mini-bar active" style={{ height: "70%" }}></div>
-                <div className="mini-bar active" style={{ height: "85%" }}></div>
-                <div className="mini-bar active" style={{ height: "100%" }}></div>
-                <div className="mini-bar" style={{ height: "60%" }}></div>
-                <div className="mini-bar active" style={{ height: "90%" }}></div>
-              </div>
-            </div>
-
-            {/* Strategy note */}
-            <div className="collage-card card-strategy">
-              <div className="sticky-label">Strategy Note</div>
-              <div className="sticky-text">"Audience first. Always ask <em>why</em> before <em>what.</em>"</div>
-            </div>
-
-            {/* Social metrics */}
-            <div className="collage-card card-social">
-              <div className="social-handle">@brand_thinking</div>
-              <div className="social-metric">
-                <div className="social-metric-item">
-                  <span className="social-metric-val">12K</span>
-                  <span className="social-metric-lbl">Reach</span>
-                </div>
-                <div className="social-metric-item">
-                  <span className="social-metric-val">98%</span>
-                  <span className="social-metric-lbl">Retention</span>
-                </div>
-                <div className="social-metric-item">
-                  <span className="social-metric-val">3×</span>
-                  <span className="social-metric-lbl">Shares</span>
-                </div>
-              </div>
-            </div>
-
-            {/* Insight note */}
-            <div className="collage-card card-note">
-              <div className="note-tag">Consumer Insight</div>
-              <p>Gen Z scrolls for identity, not just content.</p>
+            <p className="hero-para">Creative and strategic marketing professional blending storytelling, audience insight, and digital thinking to build meaningful brand experiences that resonate and last.</p>
+            <div className="hero-ctas">
+              <a href="#campaigns" className="btn-primary">View Campaign Stories</a>
+              <a href="#contact" className="btn-outline">Let's Connect</a>
             </div>
           </div>
-        </div>
+
+          <div className="hero-collage-group">
+            <div className="collage">
+              {/* Portrait placeholder with the image saved in public/divya_portrait.jpg */}
+              <div className="collage-portrait">
+                <div 
+                  className="collage-portrait-inner"
+                  style={{
+                    backgroundImage: "url('/divya_portrait.jpg')",
+                    backgroundSize: "cover",
+                    backgroundPosition: "center",
+                    backgroundRepeat: "no-repeat"
+                  }}
+                >
+                </div>
+              </div>
+
+              {/* Portrait label is placed here so it renders on top of the social card */}
+              <button className="portrait-label" type="button" aria-label="Brand Strategist — Divya Bakshi">
+                <span className="portrait-label-role" aria-hidden="true">Brand Strategist</span>
+                <span className="portrait-label-name" aria-hidden="true">Divya Bakshi</span>
+              </button>
+
+              {/* Analytics card */}
+              <div className="collage-card card-analytics">
+                <div className="card-label">Engagement Rate</div>
+                <div className="card-value">4.8%</div>
+                <div className="card-change">↑ 32% above benchmark</div>
+                <div className="mini-bar-chart">
+                  <div className="mini-bar" style={{ height: "40%" }}></div>
+                  <div className="mini-bar" style={{ height: "55%" }}></div>
+                  <div className="mini-bar active" style={{ height: "70%" }}></div>
+                  <div className="mini-bar active" style={{ height: "85%" }}></div>
+                  <div className="mini-bar active" style={{ height: "100%" }}></div>
+                  <div className="mini-bar" style={{ height: "60%" }}></div>
+                  <div className="mini-bar active" style={{ height: "90%" }}></div>
+                </div>
+              </div>
+
+              {/* Strategy note */}
+              <div className="collage-card card-strategy">
+                <div className="sticky-label">Strategy Note</div>
+                <div className="sticky-text">"Audience first. Always ask <em>why</em> before <em>what.</em>"</div>
+              </div>
+
+              {/* Social metrics */}
+              <div className="collage-card card-social">
+                <div className="social-handle">@brand_thinking</div>
+                <div className="social-metric">
+                  <div className="social-metric-item">
+                    <span className="social-metric-val">12K</span>
+                    <span className="social-metric-lbl">Reach</span>
+                  </div>
+                  <div className="social-metric-item">
+                    <span className="social-metric-val">98%</span>
+                    <span className="social-metric-lbl">Retention</span>
+                  </div>
+                  <div className="social-metric-item">
+                    <span className="social-metric-val">3×</span>
+                    <span className="social-metric-lbl">Shares</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Insight note */}
+              <div className="collage-card card-note">
+                <div className="note-tag">Consumer Insight</div>
+                <p>Gen Z scrolls for identity, not just content.</p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
