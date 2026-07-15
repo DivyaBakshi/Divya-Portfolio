@@ -38,6 +38,7 @@ export default function Home() {
   // Scroll State for Nav scrolled class
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isOpportunityOpen, setIsOpportunityOpen] = useState(false);
 
   // Modal active case study
   const [activeCase, setActiveCase] = useState<CaseStudy | null>(null);
@@ -242,12 +243,22 @@ export default function Home() {
 
       {/* NAV */}
       <nav id="navbar" className={isScrolled ? "scrolled" : ""}>
-        <a href="#" className="nav-logo">DB</a>
+        <a href="#" className="nav-logo" aria-label="Divya Bakshi home">
+          <span className="nav-logo-monogram">DB</span>
+          <span className="nav-logo-wordmark">Divya Bakshi</span>
+          <span className="nav-logo-caret" aria-hidden="true"></span>
+        </a>
         <ul className="nav-links">
           <li><a href="#think">Approach</a></li>
           <li><a href="#campaigns">Work</a></li>
           <li><a href="#desk">Desk</a></li>
           <li><a href="#timeline">Journey</a></li>
+          <li>
+            <button type="button" className="opportunity-status" onClick={() => setIsOpportunityOpen(true)}>
+              <span className="opportunity-status-dot" aria-hidden="true"></span>
+              Open to full-time roles
+            </button>
+          </li>
           <li><a href="#contact" className="nav-cta">Let's Connect</a></li>
         </ul>
         <div className="hamburger" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
@@ -275,10 +286,29 @@ export default function Home() {
             <a href="#campaigns" style={{ textDecoration: "none", color: "var(--charcoal)", fontSize: "0.85rem", letterSpacing: "0.15em", textTransform: "uppercase", fontWeight: 600 }} onClick={() => setMobileMenuOpen(false)}>Work</a>
             <a href="#desk" style={{ textDecoration: "none", color: "var(--charcoal)", fontSize: "0.85rem", letterSpacing: "0.15em", textTransform: "uppercase", fontWeight: 600 }} onClick={() => setMobileMenuOpen(false)}>Desk</a>
             <a href="#timeline" style={{ textDecoration: "none", color: "var(--charcoal)", fontSize: "0.85rem", letterSpacing: "0.15em", textTransform: "uppercase", fontWeight: 600 }} onClick={() => setMobileMenuOpen(false)}>Journey</a>
+            <button type="button" className="opportunity-status mobile-opportunity-status" onClick={() => { setMobileMenuOpen(false); setIsOpportunityOpen(true); }}>
+              <span className="opportunity-status-dot" aria-hidden="true"></span>
+              Open to full-time roles
+            </button>
             <a href="#contact" style={{ textDecoration: "none", color: "var(--burgundy)", fontSize: "0.85rem", letterSpacing: "0.15em", textTransform: "uppercase", fontWeight: 700 }} onClick={() => setMobileMenuOpen(false)}>Let's Connect</a>
           </div>
         )}
       </nav>
+
+      {isOpportunityOpen && (
+        <div className="opportunity-overlay" role="presentation" onClick={() => setIsOpportunityOpen(false)}>
+          <section className="opportunity-modal" role="dialog" aria-modal="true" aria-labelledby="opportunity-title" onClick={(event) => event.stopPropagation()}>
+            <button type="button" className="opportunity-close" aria-label="Close opportunities dialog" onClick={() => setIsOpportunityOpen(false)}>×</button>
+            <div className="opportunity-mark"><span aria-hidden="true"></span>Open to opportunities</div>
+            <h2 id="opportunity-title">Let&apos;s build meaningful work together.</h2>
+            <p>I am available for full-time brand, content, social media, and digital strategy roles where thoughtful ideas can create real momentum.</p>
+            <div className="opportunity-actions">
+              <a className="opportunity-action primary" href="mailto:bakshidivya01@gmail.com"><span>01</span> Start a conversation</a>
+              <a className="opportunity-action" href="/Divya_Resume.pdf" target="_blank" rel="noopener noreferrer"><span>02</span> View my resume</a>
+            </div>
+          </section>
+        </div>
+      )}
 
       {/* HERO SECTION */}
       <section className="hero" id="hero">
@@ -308,20 +338,25 @@ export default function Home() {
 
         <div className="hero-right">
           <div className="collage">
-            {/* Portrait placeholder with the image saved in public/divya_portrait.png */}
+            {/* Portrait placeholder with the image saved in public/divya_portrait.jpg */}
             <div className="collage-portrait">
               <div 
                 className="collage-portrait-inner"
                 style={{
-                  backgroundImage: "url('/divya_portrait.png')",
+                  backgroundImage: "url('/divya_portrait.jpg')",
                   backgroundSize: "cover",
                   backgroundPosition: "center",
                   backgroundRepeat: "no-repeat"
                 }}
               >
               </div>
-              <div className="portrait-label">Brand Strategist</div>
             </div>
+
+            {/* Portrait label is placed here so it renders on top of the social card */}
+            <button className="portrait-label" type="button" aria-label="Brand Strategist — Divya Bakshi">
+              <span className="portrait-label-role" aria-hidden="true">Brand Strategist</span>
+              <span className="portrait-label-name" aria-hidden="true">Divya Bakshi</span>
+            </button>
 
             {/* Analytics card */}
             <div className="collage-card card-analytics">
@@ -399,54 +434,6 @@ export default function Home() {
         </div>
       </div>
 
-      {/* HOW I THINK (Methodology) */}
-      <section className="think-section" id="think">
-        <div className="container-custom">
-          <div className="think-header reveal">
-          <p className="section-eyebrow">My Methodology</p>
-          <h2 className="section-title">How I Think Like<br />a <em>Brand Strategist</em></h2>
-          <p className="section-subtitle">Strategy without creativity is a blueprint. Creativity without strategy is art. I bridge both — starting with the audience and ending with impact.</p>
-        </div>
-
-        <div className="think-flow">
-          <div className="think-step reveal reveal-delay-1">
-            <div className="step-num">01</div>
-            <div className="step-icon">🔍</div>
-            <div className="step-title">Audience Insight</div>
-            <div className="step-desc">Understanding who they are, what they scroll past, what makes them stop, and what drives the follow.</div>
-          </div>
-          <div className="think-connector">→</div>
-          <div className="think-step reveal reveal-delay-2">
-            <div className="step-num">02</div>
-            <div className="step-icon">🧭</div>
-            <div className="step-title">Strategy Direction</div>
-            <div className="step-desc">Defining the brand's role in the cultural conversation and charting a path with clear positioning.</div>
-          </div>
-          <div className="think-connector">→</div>
-          <div className="think-step reveal reveal-delay-3">
-            <div className="step-num">03</div>
-            <div className="step-icon">✍️</div>
-            <div className="step-title">Creative Storytelling</div>
-            <div className="step-desc">Translating strategy into narratives that evoke emotion, drive identity, and invite engagement.</div>
-          </div>
-          <div className="think-connector">→</div>
-          <div className="think-step reveal reveal-delay-4">
-            <div className="step-num">04</div>
-            <div className="step-icon">🚀</div>
-            <div className="step-title">Campaign Execution</div>
-            <div className="step-desc">Coordinating cross-functional execution across platforms, formats, and influencer touchpoints.</div>
-          </div>
-          <div className="think-connector">→</div>
-          <div className="think-step reveal reveal-delay-4">
-            <div className="step-num">05</div>
-            <div className="step-icon">📈</div>
-            <div className="step-title">Brand Impact</div>
-            <div className="step-desc">Measuring visibility, sentiment, and engagement to refine and build compounding brand equity.</div>
-          </div>
-        </div>
-        </div>
-      </section>
-
       {/* CAMPAIGN STORIES (Works) */}
       <section className="campaigns-section" id="campaigns">
         <div className="container-custom">
@@ -465,24 +452,12 @@ export default function Home() {
               >
                 <div className="campaign-bg"></div>
                 {/* Editorial watermark text in the background */}
-                <div style={{
-                  position: "absolute",
-                  top: "15%",
-                  left: "8%",
-                  fontFamily: "var(--font-serif), serif",
-                  fontSize: idx === 0 ? "5.5rem" : "4.5rem",
-                  fontWeight: 700,
-                  color: "rgba(248, 243, 238, 0.04)",
-                  pointerEvents: "none",
-                  textTransform: "uppercase",
-                  letterSpacing: "0.05em",
-                  lineHeight: 1,
-                  userSelect: "none"
-                }}>
+                {/* Editorial watermark text in the background */}
+                <div className={`campaign-watermark ${idx === 0 ? "featured-watermark" : ""}`}>
                   {camp.id === "godrej" ? "Markets" : camp.id === "gaana" ? "Trends" : "Trust"}
                 </div>
                 <div className="campaign-expand">↗</div>
-                <div className="campaign-inner">
+                <div className="campaign-inner campaign-card-face campaign-card-front">
                   {camp.id === "godrej" && (
                     <div className="campaign-graphic-container">
                       <svg viewBox="0 0 280 240" style={{ width: "100%", height: "100%" }}>
@@ -543,6 +518,31 @@ export default function Home() {
                     ))}
                   </div>
                 </div>
+                <div className="campaign-detail-preview" aria-hidden="true">
+                  <div className="campaign-preview-head">
+                    <span>Campaign snapshot</span>
+                    <strong>Hover preview</strong>
+                  </div>
+                  <div className="campaign-preview-grid">
+                    <div className="campaign-preview-item">
+                      <span>Challenge</span>
+                      <p>{camp.details.challenge}</p>
+                    </div>
+                    <div className="campaign-preview-item">
+                      <span>Approach</span>
+                      <p>{camp.details.approach}</p>
+                    </div>
+                    <div className="campaign-preview-item">
+                      <span>Execution</span>
+                      <p>{camp.details.execution}</p>
+                    </div>
+                    <div className="campaign-preview-item">
+                      <span>Outcome</span>
+                      <p>{camp.details.outcome}</p>
+                    </div>
+                  </div>
+                  <div className="campaign-preview-foot">Click for the full case study <span>↗</span></div>
+                </div>
               </div>
             ))}
           </div>
@@ -591,6 +591,44 @@ export default function Home() {
           </div>
         </div>
       )}
+
+      {/* HOW I THINK (Methodology) */}
+      <section className="think-section" id="think">
+        <div className="container-custom">
+          <div className="think-header reveal">
+            <p className="section-eyebrow">My Methodology</p>
+            <h2 className="section-title">How I Think Like<br />a <em>Brand Strategist</em></h2>
+            <p className="section-subtitle">Strategy without creativity is a blueprint. Creativity without strategy is art. I bridge both — starting with the audience and ending with impact.</p>
+          </div>
+
+          <div className="think-flow">
+            <div className="think-step reveal reveal-delay-1">
+              <div className="step-num">01</div><div className="step-icon">🔍</div><div className="step-title">Audience Insight</div>
+              <div className="step-desc">Understanding who they are, what they scroll past, what makes them stop, and what drives the follow.</div>
+            </div>
+            <div className="think-connector">→</div>
+            <div className="think-step reveal reveal-delay-2">
+              <div className="step-num">02</div><div className="step-icon">🧭</div><div className="step-title">Strategy Direction</div>
+              <div className="step-desc">Defining the brand's role in the cultural conversation and charting a path with clear positioning.</div>
+            </div>
+            <div className="think-connector">→</div>
+            <div className="think-step reveal reveal-delay-3">
+              <div className="step-num">03</div><div className="step-icon">✍️</div><div className="step-title">Creative Storytelling</div>
+              <div className="step-desc">Translating strategy into narratives that evoke emotion, drive identity, and invite engagement.</div>
+            </div>
+            <div className="think-connector">→</div>
+            <div className="think-step reveal reveal-delay-4">
+              <div className="step-num">04</div><div className="step-icon">🚀</div><div className="step-title">Campaign Execution</div>
+              <div className="step-desc">Coordinating cross-functional execution across platforms, formats, and influencer touchpoints.</div>
+            </div>
+            <div className="think-connector">→</div>
+            <div className="think-step reveal reveal-delay-4">
+              <div className="step-num">05</div><div className="step-icon">📈</div><div className="step-title">Brand Impact</div>
+              <div className="step-desc">Measuring visibility, sentiment, and engagement to refine and build compounding brand equity.</div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* WHAT BRANDS NEED VS WHAT I BUILD (Consumer Psychology) */}
       <section className="psychology-section" id="psychology">
