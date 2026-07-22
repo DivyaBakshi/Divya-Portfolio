@@ -2,6 +2,20 @@
 
 import { useState, useEffect } from "react";
 
+interface BrandSection {
+  brandName: string;
+  challenge: string;
+  approach: string;
+  execution: string;
+  outcome: string;
+  tags: {
+    challenge: string;
+    approach: string;
+    execution: string;
+    outcome: string;
+  };
+}
+
 // Campaign Stories interface
 interface CaseStudy {
   id: string;
@@ -15,7 +29,14 @@ interface CaseStudy {
     approach: string;
     execution: string;
     outcome: string;
+    tags?: {
+      challenge: string;
+      approach: string;
+      execution: string;
+      outcome: string;
+    };
   };
+  brandSections?: BrandSection[];
 }
 
 // Brand Audit interface
@@ -42,6 +63,8 @@ export default function Home() {
 
   // Modal active case study
   const [activeCase, setActiveCase] = useState<CaseStudy | null>(null);
+  const [hoverBrandIndex, setHoverBrandIndex] = useState<Record<string, number>>({});
+  const [modalBrandTab, setModalBrandTab] = useState<"all" | number>("all");
 
   // Active diagnostic audit target
   const [activeAuditBrand, setActiveAuditBrand] = useState<"godrej" | "gaana" | "mahindra">("godrej");
@@ -50,21 +73,55 @@ export default function Home() {
   const campaigns: CaseStudy[] = [
     {
       id: "godrej",
-      company: "Madison World × Godrej Properties",
+      company: "Madison World × Godrej Properties × Blue Star",
       title: "Multi-Market Brand Communication & Digital Strategy",
-      desc: "Managed brand-led digital initiatives across multiple markets, aligning audience insights with creative direction to strengthen Godrej Properties' digital brand presence.",
+      desc: "Managed brand-led digital initiatives across multiple markets, aligning audience insights with creative direction for Godrej Properties and Blue Star.",
       accentClass: "campaign-card-1",
       metrics: [
+        { val: "2", lbl: "Iconic Brands" },
         { val: "5+", lbl: "Markets" },
-        { val: "360°", lbl: "Execution" },
         { val: "42%", lbl: "Engagement Lift" }
       ],
       details: {
         challenge: "Managing high-end digital initiatives for Godrej Properties across diverse regional markets while keeping the overall luxury brand communication coherent and consistent.",
         approach: "Developing a modular campaign planning template that standardized brand storytelling guidelines while allowing local agency setups to customize content for regional relevance.",
         execution: "Orchestrated cross-functional digital execution. Collaborated with client heads to scale influencer marketing programs, aligning partner content directly with Godrej's premium design philosophy.",
-        outcome: "Achieved seamless multi-market integration. Improved turn-around times for local digital assets while raising engagement metrics across Godrej Properties digital campaigns."
-      }
+        outcome: "Achieved seamless multi-market integration. Improved turn-around times for local digital assets while raising engagement metrics across Godrej Properties digital campaigns.",
+        tags: {
+          challenge: "🏛️ Luxury Brand Coherence",
+          approach: "📐 Modular Storytelling Template",
+          execution: "✨ Influencer & Partner Scale",
+          outcome: "📈 Multi-Market Lift"
+        }
+      },
+      brandSections: [
+        {
+          brandName: "Godrej Properties",
+          challenge: "Managing high-end digital initiatives for Godrej Properties across diverse regional markets while keeping the overall luxury brand communication coherent and consistent.",
+          approach: "Developing a modular campaign planning template that standardized brand storytelling guidelines while allowing local agency setups to customize content for regional relevance.",
+          execution: "Orchestrated cross-functional digital execution. Collaborated with client heads to scale influencer marketing programs, aligning partner content directly with Godrej's premium design philosophy.",
+          outcome: "Achieved seamless multi-market integration. Improved turn-around times for local digital assets while raising engagement metrics across Godrej Properties digital campaigns.",
+          tags: {
+            challenge: "🏛️ Luxury Brand Alignment",
+            approach: "📐 Modular Strategy Template",
+            execution: "✨ Influencer & Partner Scale",
+            outcome: "📈 Multi-Market Lift"
+          }
+        },
+        {
+          brandName: "Blue Star",
+          challenge: "Translating Blue Star's brand and business objectives into a coherent channel strategy balancing budget allocation, audience targeting, and consistent presence across a fast-fragmenting mix of digital and connected platforms.",
+          approach: "Built a channel strategy framework that tied media spend and audience segments directly to business goals, prioritizing platforms based on relevance and reach rather than legacy habit.",
+          execution: "Managed external agency and vendor partnerships end-to-end from planning through delivery coordinating brand placements while actively scouting and onboarding emerging platforms to expand Blue Star's presence ahead of competitors.",
+          outcome: "Strengthened cross-platform brand consistency and expanded Blue Star's footprint into new digital touch points, with more disciplined budget-to-audience alignment across campaigns.",
+          tags: {
+            challenge: "⚖️ Channel & Budget Strategy",
+            approach: "🎯 Goal-Oriented Media Framework",
+            execution: "🚀 Vendor & Platform Onboarding",
+            outcome: "🌐 Expanded Digital Footprint"
+          }
+        }
+      ]
     },
     {
       id: "gaana",
@@ -81,7 +138,13 @@ export default function Home() {
         challenge: "Staying top-of-mind in the hyper-competitive audio streaming space. The platform needed to transition from passive sharing to active cultural participation.",
         approach: "Implemented a trend-monitoring sprint structure. Monitored daily music and pop-culture moments and structured immediate, context-aware content hooks.",
         execution: "Created interactive social formats. Designed content puzzles, trend-jacking memes, and audience playlists that encouraged user-generated content and music sharing.",
-        outcome: "Driven significant virality and engagement metrics. Boosted comment sentiment positivity and strengthened Gaana's reputation as a brand culturally attuned to listeners."
+        outcome: "Driven significant virality and engagement metrics. Boosted comment sentiment positivity and strengthened Gaana's reputation as a brand culturally attuned to listeners.",
+        tags: {
+          challenge: "🎵 Audience Retention",
+          approach: "⚡ Trend Sprint Framework",
+          execution: "🧩 Interactive Social Content",
+          outcome: "🔥 YoY Engagement Surge"
+        }
       }
     },
     {
@@ -99,7 +162,13 @@ export default function Home() {
         challenge: "Managing complex brand communication and online reputation for a leading vacation ownership brand, where customer feedback requires delicate, structured responses.",
         approach: "Drafted and standardized digital communication playbooks. Designed clear escalation pathways, empathetic response templates, and influencer collaboration guidelines.",
         execution: "Coordinated influencer partnerships and customer feedback integrations. Ensured influencer reviews focused on authentic family travel narratives rather than generic travel posts.",
-        outcome: "Substantially decreased critical sentiment spikes. Formed high-performing, authentic partner portfolios that raised positive brand sentiment scores across key networks."
+        outcome: "Substantially decreased critical sentiment spikes. Formed high-performing, authentic partner portfolios that raised positive brand sentiment scores across key networks.",
+        tags: {
+          challenge: "🛡️ Reputation & Trust",
+          approach: "📘 Empathetic Playbook",
+          execution: "🤝 Influencer Collaboration",
+          outcome: "🌟 +35% Sentiment Lift"
+        }
       }
     }
   ];
@@ -524,26 +593,70 @@ export default function Home() {
                 <div className="campaign-detail-preview" aria-hidden="true">
                   <div className="campaign-preview-head">
                     <span>Campaign snapshot</span>
-                    <strong>Hover preview</strong>
+                    {camp.brandSections ? (
+                      <div className="preview-brand-tabs">
+                        {camp.brandSections.map((b, bIdx) => (
+                          <button
+                            key={bIdx}
+                            className={`preview-tab-btn ${(hoverBrandIndex[camp.id] ?? 0) === bIdx ? "active" : ""}`}
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              setHoverBrandIndex(prev => ({ ...prev, [camp.id]: bIdx }));
+                            }}
+                            onMouseEnter={() => {
+                              setHoverBrandIndex(prev => ({ ...prev, [camp.id]: bIdx }));
+                            }}
+                          >
+                            {b.brandName}
+                          </button>
+                        ))}
+                      </div>
+                    ) : (
+                      <strong>Hover preview</strong>
+                    )}
                   </div>
-                  <div className="campaign-preview-grid">
-                    <div className="campaign-preview-item">
-                      <span>Challenge</span>
-                      <p>{camp.details.challenge}</p>
+                  {camp.brandSections ? (() => {
+                    const currentSection = camp.brandSections[hoverBrandIndex[camp.id] ?? 0];
+                    return (
+                      <div className="campaign-preview-grid">
+                        <div className="campaign-preview-item">
+                          <span>Challenge</span>
+                          <p>{currentSection.challenge}</p>
+                        </div>
+                        <div className="campaign-preview-item">
+                          <span>Approach</span>
+                          <p>{currentSection.approach}</p>
+                        </div>
+                        <div className="campaign-preview-item">
+                          <span>Execution</span>
+                          <p>{currentSection.execution}</p>
+                        </div>
+                        <div className="campaign-preview-item">
+                          <span>Outcome</span>
+                          <p>{currentSection.outcome}</p>
+                        </div>
+                      </div>
+                    );
+                  })() : (
+                    <div className="campaign-preview-grid">
+                      <div className="campaign-preview-item">
+                        <span>Challenge</span>
+                        <p>{camp.details.challenge}</p>
+                      </div>
+                      <div className="campaign-preview-item">
+                        <span>Approach</span>
+                        <p>{camp.details.approach}</p>
+                      </div>
+                      <div className="campaign-preview-item">
+                        <span>Execution</span>
+                        <p>{camp.details.execution}</p>
+                      </div>
+                      <div className="campaign-preview-item">
+                        <span>Outcome</span>
+                        <p>{camp.details.outcome}</p>
+                      </div>
                     </div>
-                    <div className="campaign-preview-item">
-                      <span>Approach</span>
-                      <p>{camp.details.approach}</p>
-                    </div>
-                    <div className="campaign-preview-item">
-                      <span>Execution</span>
-                      <p>{camp.details.execution}</p>
-                    </div>
-                    <div className="campaign-preview-item">
-                      <span>Outcome</span>
-                      <p>{camp.details.outcome}</p>
-                    </div>
-                  </div>
+                  )}
                   <div className="campaign-preview-foot">Click for the full case study <span>↗</span></div>
                 </div>
               </div>
@@ -572,24 +685,79 @@ export default function Home() {
               <h3 className="campaign-title" style={{ fontSize: "2rem", marginTop: "8px" }}>{activeCase.title}</h3>
             </div>
             <div className="modal-body">
-              <div className="case-grid">
-                <div className="case-block">
-                  <h4>The Challenge</h4>
-                  <p>{activeCase.details.challenge}</p>
+              {activeCase.brandSections ? (
+                <>
+                  <div className="modal-brand-switcher">
+                    <button
+                      className={`modal-brand-tab ${modalBrandTab === "all" ? "active" : ""}`}
+                      onClick={() => setModalBrandTab("all")}
+                    >
+                      Show Both Sections
+                    </button>
+                    {activeCase.brandSections.map((b, bIdx) => (
+                      <button
+                        key={bIdx}
+                        className={`modal-brand-tab ${modalBrandTab === bIdx ? "active" : ""}`}
+                        onClick={() => setModalBrandTab(bIdx)}
+                      >
+                        Part {bIdx + 1}: {b.brandName}
+                      </button>
+                    ))}
+                  </div>
+
+                  {activeCase.brandSections.map((sec, secIdx) => {
+                    if (modalBrandTab !== "all" && modalBrandTab !== secIdx) return null;
+                    return (
+                      <div key={secIdx}>
+                        <div className="case-section-header">
+                          <span className="case-section-tag">Part 0{secIdx + 1}</span>
+                          <h4 className="case-section-title">{sec.brandName}</h4>
+                        </div>
+                        <div className="case-grid">
+                          <div className="case-block">
+                            <h4>The Challenge</h4>
+                            <p>{sec.challenge}</p>
+                          </div>
+                          <div className="case-block">
+                            <h4>The Approach</h4>
+                            <p>{sec.approach}</p>
+                          </div>
+                          <div className="case-block">
+                            <h4>The Execution</h4>
+                            <p>{sec.execution}</p>
+                          </div>
+                          <div className="case-block">
+                            <h4>The Outcome</h4>
+                            <p>{sec.outcome}</p>
+                          </div>
+                        </div>
+                        {secIdx < activeCase.brandSections!.length - 1 && modalBrandTab === "all" && (
+                          <div className="case-divider"></div>
+                        )}
+                      </div>
+                    );
+                  })}
+                </>
+              ) : (
+                <div className="case-grid">
+                  <div className="case-block">
+                    <h4>The Challenge</h4>
+                    <p>{activeCase.details.challenge}</p>
+                  </div>
+                  <div className="case-block">
+                    <h4>The Approach</h4>
+                    <p>{activeCase.details.approach}</p>
+                  </div>
+                  <div className="case-block">
+                    <h4>The Execution</h4>
+                    <p>{activeCase.details.execution}</p>
+                  </div>
+                  <div className="case-block">
+                    <h4>The Outcome</h4>
+                    <p>{activeCase.details.outcome}</p>
+                  </div>
                 </div>
-                <div className="case-block">
-                  <h4>The Approach</h4>
-                  <p>{activeCase.details.approach}</p>
-                </div>
-                <div className="case-block">
-                  <h4>The Execution</h4>
-                  <p>{activeCase.details.execution}</p>
-                </div>
-                <div className="case-block">
-                  <h4>The Outcome</h4>
-                  <p>{activeCase.details.outcome}</p>
-                </div>
-              </div>
+              )}
             </div>
           </div>
         </div>
@@ -872,6 +1040,19 @@ export default function Home() {
             </div>
 
             <div className="skill-card reveal reveal-delay-5">
+              <span className="skill-icon">🌐</span>
+              <h3 className="skill-name">GWI</h3>
+              <p className="skill-sub">Global consumer insights, audience profiling, trend analysis, and market research.</p>
+              <div className="skill-level">
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot"></span>
+              </div>
+            </div>
+
+            <div className="skill-card reveal reveal-delay-6">
               <span className="skill-icon">⚡</span>
               <h3 className="skill-name">Zapier</h3>
               <p className="skill-sub">Workflow automations, tool integrations, and automatic pipeline synchronization.</p>
@@ -884,7 +1065,7 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="skill-card reveal reveal-delay-6">
+            <div className="skill-card reveal reveal-delay-7">
               <span className="skill-icon">📝</span>
               <h3 className="skill-name">Microsoft Office</h3>
               <p className="skill-sub">Detailed campaign pitch decks, planning spreadsheets, and executive reports.</p>
@@ -928,7 +1109,7 @@ export default function Home() {
                 transition: "all 0.3s ease"
               }}
             >
-              Godrej Properties
+              Godrej Properties × Blue Star
             </button>
             <button
               onClick={() => setActiveAuditBrand("gaana")}
@@ -973,7 +1154,7 @@ export default function Home() {
           <div className="audit-board reveal">
             <div className="audit-header">
               <h3 className="audit-header-title">
-                {activeAuditBrand === "godrej" && "Madison World × Godrej properties"}
+                {activeAuditBrand === "godrej" && "Madison World × Godrej Properties × Blue Star"}
                 {activeAuditBrand === "gaana" && "Gamma Gaana"}
                 {activeAuditBrand === "mahindra" && "Gozoop × Club Mahindra"}
               </h3>
@@ -1026,7 +1207,7 @@ export default function Home() {
               <span className="timeline-date">2023 — Present</span>
               <h3 className="timeline-role">Media Planning Manager</h3>
               <div className="timeline-company">Madison World</div>
-              <p className="timeline-story">Directing digital initiatives and multi-market communications for Godrej Properties. Standardizing guidelines across regional sub-offices to unify branding and boost conversion rates.</p>
+              <p className="timeline-story">Directing digital initiatives and multi-market communications for Godrej Properties &amp; Blue Star. Standardizing guidelines across regional sub-offices to unify branding and boost conversion rates.</p>
               <div className="timeline-tags">
                 <span className="timeline-tag">Brand Communication</span>
                 <span className="timeline-tag">Campaign Strategy</span>
