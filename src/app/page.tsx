@@ -62,7 +62,7 @@ export default function Home() {
       details: {
         challenge: "Managing high-end digital initiatives for Godrej Properties across diverse regional markets while keeping the overall luxury brand communication coherent and consistent.",
         approach: "Developing a modular campaign planning template that standardized brand storytelling guidelines while allowing local agency setups to customize content for regional relevance.",
-        execution: "Orchestrated cross-functional digital execution. Collaborated with key agency heads to scale influencer marketing programs, aligning partner content directly with Godrej's premium design philosophy.",
+        execution: "Orchestrated cross-functional digital execution. Collaborated with client heads to scale influencer marketing programs, aligning partner content directly with Godrej's premium design philosophy.",
         outcome: "Achieved seamless multi-market integration. Improved turn-around times for local digital assets while raising engagement metrics across Godrej Properties digital campaigns."
       }
     },
@@ -70,7 +70,7 @@ export default function Home() {
       id: "gaana",
       company: "Gamma Gaana",
       title: "Social Media Management & Content Planning",
-      desc: "Spearheaded trend research and context-aware creative content strategy to drive engagement and music streaming shares across key social networks.",
+      desc: "Crafted trend-driven social media strategies and engaging content to strengthen brand presence, maximize audience engagement, and drive music streaming growth.",
       accentClass: "campaign-card-2",
       metrics: [
         { val: "+28%", lbl: "Engagement YoY" },
@@ -343,7 +343,7 @@ export default function Home() {
             <div className="collage">
               {/* Portrait placeholder with the image saved in public/divya_portrait.jpg */}
               <div className="collage-portrait">
-                <div 
+                <div
                   className="collage-portrait-inner"
                   style={{
                     backgroundImage: "url('/divya_portrait.jpg')",
@@ -637,62 +637,62 @@ export default function Home() {
       <section className="psychology-section" id="psychology">
         <div className="container-custom">
           <div className="reveal">
-          <p className="section-eyebrow">Translation Matrix</p>
-          <h2 className="section-title">What Brands Need vs<br />What I <em>Build</em></h2>
-          <p className="section-subtitle">Splitting common advertising problems with client-side consumer content solutions.</p>
-        </div>
+            <p className="section-eyebrow">Translation Matrix</p>
+            <h2 className="section-title">What Brands Need vs<br />What I <em>Build</em></h2>
+            <p className="section-subtitle">Splitting common advertising problems with client-side consumer content solutions.</p>
+          </div>
 
-        <div className="psychology-grid">
-          <div className="content-mockup reveal reveal-delay-1">
-            <div className="phone-mockup">
-              <div className="phone-screen">
-                <div className="phone-post">
-                  <div className="post-header">
-                    <div className="post-avatar"></div>
-                    <div>
-                      <div className="post-user">divya_bakshi</div>
-                      <div className="post-time">Active now</div>
+          <div className="psychology-grid">
+            <div className="content-mockup reveal reveal-delay-1">
+              <div className="phone-mockup">
+                <div className="phone-screen">
+                  <div className="phone-post">
+                    <div className="post-header">
+                      <div className="post-avatar"></div>
+                      <div>
+                        <div className="post-user">divya_bakshi</div>
+                        <div className="post-time">Active now</div>
+                      </div>
+                    </div>
+                    <div className="post-image-placeholder">Storytelling System</div>
+                    <p className="post-caption">Audiences don't buy what you make; they buy how it makes them feel. Authentic stories convert faster than dry feature listings.</p>
+                    <div className="post-engagement">
+                      <span>❤ 1,840 likes</span>
+                      <span>💬 120 comments</span>
                     </div>
                   </div>
-                  <div className="post-image-placeholder">Storytelling System</div>
-                  <p className="post-caption">Audiences don't buy what you make; they buy how it makes them feel. Authentic stories convert faster than dry feature listings.</p>
-                  <div className="post-engagement">
-                    <span>❤ 1,840 likes</span>
-                    <span>💬 120 comments</span>
-                  </div>
+                </div>
+                <div className="floating-card float-right">
+                  <div className="float-label">Insight Lifts</div>
+                  <div className="float-val">+42%</div>
+                  <div className="float-lbl">Engagement Rate</div>
+                </div>
+                <div className="floating-card float-left">
+                  <div className="float-label">Audience Focus</div>
+                  <div className="float-val">Gen Z</div>
+                  <div className="float-lbl">Platform Natives</div>
                 </div>
               </div>
-               <div className="floating-card float-right">
-                <div className="float-label">Insight Lifts</div>
-                <div className="float-val">+42%</div>
-                <div className="float-lbl">Engagement Rate</div>
-              </div>
-              <div className="floating-card float-left">
-                <div className="float-label">Audience Focus</div>
-                <div className="float-val">Gen Z</div>
-                <div className="float-lbl">Platform Natives</div>
-              </div>
             </div>
-          </div>
 
-          <div className="strategy-cards reveal reveal-delay-2">
-            <div className="strat-card">
-              <div className="strat-card-label">Low Engagement</div>
-              <h3 className="strat-card-title">Audience-First Content Systems</h3>
-              <p className="strat-card-desc">Instead of broadcasting generic messaging, create native social-first feedback loops. Craft hooks that stop the thumb and design platforms for high active conversions.</p>
-            </div>
-            <div className="strat-card">
-              <div className="strat-card-label">Weak Storytelling</div>
-              <h3 className="strat-card-title">Narrative-Led Communication</h3>
-              <p className="strat-card-desc">Develop editorial-grade narrative arcs that build long-term emotional resonance, successfully translating products into identity hooks.</p>
-            </div>
-            <div className="strat-card">
-              <div className="strat-card-label">Platform Inconsistency</div>
-              <h3 className="strat-card-title">Integrated Digital Direction</h3>
-              <p className="strat-card-desc">Coordinate multi-market assets to maintain a unified, high-end brand identity across reels, grids, websites, PR nodes, and influencer partnerships.</p>
+            <div className="strategy-cards reveal reveal-delay-2">
+              <div className="strat-card">
+                <div className="strat-card-label">Low Engagement</div>
+                <h3 className="strat-card-title">Audience-First Content Systems</h3>
+                <p className="strat-card-desc">Instead of broadcasting generic messaging, create native social-first feedback loops. Craft hooks that stop the thumb and design platforms for high active conversions.</p>
+              </div>
+              <div className="strat-card">
+                <div className="strat-card-label">Weak Storytelling</div>
+                <h3 className="strat-card-title">Narrative-Led Communication</h3>
+                <p className="strat-card-desc">Develop editorial-grade narrative arcs that build long-term emotional resonance, successfully translating products into identity hooks.</p>
+              </div>
+              <div className="strat-card">
+                <div className="strat-card-label">Platform Inconsistency</div>
+                <h3 className="strat-card-title">Integrated Digital Direction</h3>
+                <p className="strat-card-desc">Coordinate multi-market assets to maintain a unified, high-end brand identity across reels, grids, websites, PR nodes, and influencer partnerships.</p>
+              </div>
             </div>
           </div>
-        </div>
         </div>
       </section>
 
@@ -700,112 +700,112 @@ export default function Home() {
       <section className="desk-section" id="desk">
         <div className="container-custom">
           <p className="section-eyebrow">Inside My Workspace</p>
-        <h2 className="section-title">Inside My <em>Strategy Desk</em></h2>
-        <p className="section-subtitle">A digital blueprint of how I coordinate campaigns, map trends, and organize influencer workflows in real-time.</p>
+          <h2 className="section-title">Inside My <em>Strategy Desk</em></h2>
+          <p className="section-subtitle">A digital blueprint of how I coordinate campaigns, map trends, and organize influencer workflows in real-time.</p>
 
-        <div className="desk-board">
-          {/* Item 1: Yellow sticky note */}
-          <div className="desk-item desk-sticky" style={{ transform: "rotate(-2deg)" }}>
-            <div className="sticky-top">Strategy Note</div>
-            <div className="sticky-content">"Audience first. Always ask <strong>why</strong> before <strong>what</strong>."</div>
-          </div>
+          <div className="desk-board">
+            {/* Item 1: Yellow sticky note */}
+            <div className="desk-item desk-sticky" style={{ transform: "rotate(-2deg)" }}>
+              <div className="sticky-top">Strategy Note</div>
+              <div className="sticky-content">"Audience first. Always ask <strong>why</strong> before <strong>what</strong>."</div>
+            </div>
 
-          {/* Item 2: KPI widget */}
-          <div className="desk-item desk-kpi">
-            <span className="kpi-val">4.8%</span>
-            <span className="kpi-label">Avg. Campaign<br />Engagement Rate</span>
-          </div>
+            {/* Item 2: KPI widget */}
+            <div className="desk-item desk-kpi">
+              <span className="kpi-val">4.8%</span>
+              <span className="kpi-label">Avg. Campaign<br />Engagement Rate</span>
+            </div>
 
-          {/* Item 3 & 4: Calendar widget */}
-          <div className="desk-item desk-cal">
-            <div className="cal-header">Content Pipeline &bull; May 2026</div>
-            <div className="cal-grid">
-              <div className="cal-day header">M</div>
-              <div className="cal-day header">T</div>
-              <div className="cal-day header">W</div>
-              <div className="cal-day header">T</div>
-              <div className="cal-day header">F</div>
-              <div className="cal-day header">S</div>
-              <div className="cal-day header">S</div>
+            {/* Item 3 & 4: Calendar widget */}
+            <div className="desk-item desk-cal">
+              <div className="cal-header">Content Pipeline &bull; May 2026</div>
+              <div className="cal-grid">
+                <div className="cal-day header">M</div>
+                <div className="cal-day header">T</div>
+                <div className="cal-day header">W</div>
+                <div className="cal-day header">T</div>
+                <div className="cal-day header">F</div>
+                <div className="cal-day header">S</div>
+                <div className="cal-day header">S</div>
 
-              <div className="cal-day">1</div>
-              <div className="cal-day">2</div>
-              <div className="cal-day marked">3</div>
-              <div className="cal-day">4</div>
-              <div className="cal-day active">5</div>
-              <div className="cal-day">6</div>
-              <div className="cal-day">7</div>
-              <div className="cal-day">8</div>
-              <div className="cal-day today">9</div>
-              <div className="cal-day">10</div>
-              <div className="cal-day">11</div>
-              <div className="cal-day marked">12</div>
-              <div className="cal-day">13</div>
-              <div className="cal-day">14</div>
+                <div className="cal-day">1</div>
+                <div className="cal-day">2</div>
+                <div className="cal-day marked">3</div>
+                <div className="cal-day">4</div>
+                <div className="cal-day active">5</div>
+                <div className="cal-day">6</div>
+                <div className="cal-day">7</div>
+                <div className="cal-day">8</div>
+                <div className="cal-day today">9</div>
+                <div className="cal-day">10</div>
+                <div className="cal-day">11</div>
+                <div className="cal-day marked">12</div>
+                <div className="cal-day">13</div>
+                <div className="cal-day">14</div>
+              </div>
+            </div>
+
+            {/* Item 5: Blue sticky note */}
+            <div className="desk-item desk-sticky blue" style={{ transform: "rotate(1.5deg)" }}>
+              <div className="sticky-top">Insight Signal</div>
+              <div className="sticky-content">Gen Z scrolls for <strong>identity</strong>, not just products. Align aesthetics with community values.</div>
+            </div>
+
+            {/* Item 6: Social Trend Signals */}
+            <div className="desk-item desk-trend">
+              <div className="sticky-top" style={{ color: "var(--gold-light)", borderBottom: "1px solid rgba(248,243,238,0.2)", paddingBottom: "6px" }}>Trend Signals</div>
+              <div className="trend-item">
+                <span className="trend-num">01</span>
+                <span className="trend-text">Editorial Reels</span>
+                <span className="trend-arrow">▲</span>
+              </div>
+              <div className="trend-item">
+                <span className="trend-num">02</span>
+                <span className="trend-text">Text Carousels</span>
+                <span className="trend-arrow">▲</span>
+              </div>
+              <div className="trend-item">
+                <span className="trend-num">03</span>
+                <span className="trend-text">Lofi Voice Notes</span>
+                <span className="trend-arrow">▼</span>
+              </div>
+            </div>
+
+            {/* Item 7 & 8: Influencer roster guide */}
+            <div className="desk-item desk-influence">
+              <div className="influence-header">Influencer Mix Strategy</div>
+              <div className="influencer-chips">
+                <div className="inf-chip">Lifestyle <span>(35%)</span></div>
+                <div className="inf-chip">Art &amp; Design <span>(25%)</span></div>
+                <div className="inf-chip">Travel / Places <span>(20%)</span></div>
+                <div className="inf-chip">Music / Tech <span>(20%)</span></div>
+              </div>
+            </div>
+
+            {/* Item 9: Pink sticky note */}
+            <div className="desk-item desk-sticky pink" style={{ transform: "rotate(-1deg)" }}>
+              <div className="sticky-top">Brand Guideline</div>
+              <div className="sticky-content">Consistency builds trust. <strong>Integrated campaigns</strong> outperform isolated posts.</div>
+            </div>
+
+            {/* Item 10: KPI widget 2 */}
+            <div className="desk-item desk-kpi">
+              <span className="kpi-val">12+</span>
+              <span className="kpi-label">Active Market<br />campaigns run</span>
+            </div>
+
+            {/* Item 11: Green sticky note */}
+            <div className="desk-item desk-sticky green" style={{ transform: "rotate(2deg)" }}>
+              <div className="sticky-top">Crisis Check</div>
+              <div className="sticky-content">In reputation, <strong>40% faster response</strong> SLA stops sentiment spikes. Empathy first.</div>
+            </div>
+
+            {/* Item 12: KPI widget 3 */}
+            <div className="desk-item desk-kpi">
+              <span className="kpi-val">+35%</span>
+              <span className="kpi-label">Online Sentiment<br />Score Lift</span>
             </div>
           </div>
-
-          {/* Item 5: Blue sticky note */}
-          <div className="desk-item desk-sticky blue" style={{ transform: "rotate(1.5deg)" }}>
-            <div className="sticky-top">Insight Signal</div>
-            <div className="sticky-content">Gen Z scrolls for <strong>identity</strong>, not just products. Align aesthetics with community values.</div>
-          </div>
-
-          {/* Item 6: Social Trend Signals */}
-          <div className="desk-item desk-trend">
-            <div className="sticky-top" style={{ color: "var(--gold-light)", borderBottom: "1px solid rgba(248,243,238,0.2)", paddingBottom: "6px" }}>Trend Signals</div>
-            <div className="trend-item">
-              <span className="trend-num">01</span>
-              <span className="trend-text">Editorial Reels</span>
-              <span className="trend-arrow">▲</span>
-            </div>
-            <div className="trend-item">
-              <span className="trend-num">02</span>
-              <span className="trend-text">Text Carousels</span>
-              <span className="trend-arrow">▲</span>
-            </div>
-            <div className="trend-item">
-              <span className="trend-num">03</span>
-              <span className="trend-text">Lofi Voice Notes</span>
-              <span className="trend-arrow">▼</span>
-            </div>
-          </div>
-
-          {/* Item 7 & 8: Influencer roster guide */}
-          <div className="desk-item desk-influence">
-            <div className="influence-header">Influencer Mix Strategy</div>
-            <div className="influencer-chips">
-              <div className="inf-chip">Lifestyle <span>(35%)</span></div>
-              <div className="inf-chip">Art &amp; Design <span>(25%)</span></div>
-              <div className="inf-chip">Travel / Places <span>(20%)</span></div>
-              <div className="inf-chip">Music / Tech <span>(20%)</span></div>
-            </div>
-          </div>
-
-          {/* Item 9: Pink sticky note */}
-          <div className="desk-item desk-sticky pink" style={{ transform: "rotate(-1deg)" }}>
-            <div className="sticky-top">Brand Guideline</div>
-            <div className="sticky-content">Consistency builds trust. <strong>Integrated campaigns</strong> outperform isolated posts.</div>
-          </div>
-
-          {/* Item 10: KPI widget 2 */}
-          <div className="desk-item desk-kpi">
-            <span className="kpi-val">12+</span>
-            <span className="kpi-label">Active Market<br />campaigns run</span>
-          </div>
-
-          {/* Item 11: Green sticky note */}
-          <div className="desk-item desk-sticky green" style={{ transform: "rotate(2deg)" }}>
-            <div className="sticky-top">Crisis Check</div>
-            <div className="sticky-content">In reputation, <strong>40% faster response</strong> SLA stops sentiment spikes. Empathy first.</div>
-          </div>
-
-          {/* Item 12: KPI widget 3 */}
-          <div className="desk-item desk-kpi">
-            <span className="kpi-val">+35%</span>
-            <span className="kpi-label">Online Sentiment<br />Score Lift</span>
-          </div>
-        </div>
         </div>
       </section>
 
@@ -813,77 +813,90 @@ export default function Home() {
       <section className="skills-section" id="skills">
         <div className="container-custom">
           <div className="reveal">
-          <p className="section-eyebrow">Technical Capabilities</p>
-          <h2 className="section-title">The Strategy <em>Stack</em></h2>
-          <p className="section-subtitle">Bridging campaign planning systems, target analytics, and execution triggers.</p>
-        </div>
-
-        <div className="skills-grid">
-          <div className="skill-card reveal reveal-delay-1">
-            <span className="skill-icon">💼</span>
-            <h3 className="skill-name">Meta Business Suite</h3>
-            <p className="skill-sub">Ad planning, budget allocation, segment targets, and asset orchestration.</p>
-            <div className="skill-level">
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot"></span>
-            </div>
+            <p className="section-eyebrow">Technical Capabilities</p>
+            <h2 className="section-title">The Strategy <em>Stack</em></h2>
+            <p className="section-subtitle">Bridging campaign planning systems, target analytics, and execution triggers.</p>
           </div>
 
-          <div className="skill-card reveal reveal-delay-2">
-            <span className="skill-icon">📊</span>
-            <h3 className="skill-name">Google Ads &amp; Analytics</h3>
-            <p className="skill-sub">Search campaigns, keyword modeling, traffic analytics, and tracking dashboards.</p>
-            <div className="skill-level">
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot"></span>
-              <span className="skill-dot"></span>
+          <div className="skills-grid">
+            <div className="skill-card reveal reveal-delay-1">
+              <span className="skill-icon">💼</span>
+              <h3 className="skill-name">Meta Business Suite</h3>
+              <p className="skill-sub">Ad planning, budget allocation, segment targets, and Campaign Management.</p>
+              <div className="skill-level">
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot"></span>
+              </div>
             </div>
-          </div>
 
-          <div className="skill-card reveal reveal-delay-3">
-            <span className="skill-icon">☁</span>
-            <h3 className="skill-name">Salesforce</h3>
-            <p className="skill-sub">Profiling customer segments, journey mapping, and lead nurturing pipelines.</p>
-            <div className="skill-level">
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot"></span>
-              <span className="skill-dot"></span>
+            <div className="skill-card reveal reveal-delay-2">
+              <span className="skill-icon">📊</span>
+              <h3 className="skill-name">Google Ads &amp; Analytics</h3>
+              <p className="skill-sub">Search & Display campaigns, keyword modeling, traffic analytics, and tracking dashboards.</p>
+              <div className="skill-level">
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot"></span>
+                <span className="skill-dot"></span>
+              </div>
             </div>
-          </div>
 
-          <div className="skill-card reveal reveal-delay-4">
-            <span className="skill-icon">⚡</span>
-            <h3 className="skill-name">Zapier</h3>
-            <p className="skill-sub">Workflow automations, tool integrations, and automatic pipeline synchronization.</p>
-            <div className="skill-level">
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot full"></span>
+            <div className="skill-card reveal reveal-delay-3">
+              <span className="skill-icon">🎯</span>
+              <h3 className="skill-name">DV360</h3>
+              <p className="skill-sub">Programmatic media buying, audience targeting, campaign execution, and video strategy.</p>
+              <div className="skill-level">
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot"></span>
+              </div>
             </div>
-          </div>
 
-          <div className="skill-card reveal reveal-delay-5">
-            <span className="skill-icon">📝</span>
-            <h3 className="skill-name">Microsoft Office</h3>
-            <p className="skill-sub">Detailed campaign pitch decks, planning spreadsheets, and executive reports.</p>
-            <div className="skill-level">
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot filled"></span>
-              <span className="skill-dot full"></span>
+            <div className="skill-card reveal reveal-delay-4">
+              <span className="skill-icon">☁</span>
+              <h3 className="skill-name">Salesforce</h3>
+              <p className="skill-sub">Profiling customer segments, journey mapping, and lead nurturing pipelines.</p>
+              <div className="skill-level">
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot"></span>
+                <span className="skill-dot"></span>
+              </div>
+            </div>
+
+            <div className="skill-card reveal reveal-delay-5">
+              <span className="skill-icon">⚡</span>
+              <h3 className="skill-name">Zapier</h3>
+              <p className="skill-sub">Workflow automations, tool integrations, and automatic pipeline synchronization.</p>
+              <div className="skill-level">
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot full"></span>
+              </div>
+            </div>
+
+            <div className="skill-card reveal reveal-delay-6">
+              <span className="skill-icon">📝</span>
+              <h3 className="skill-name">Microsoft Office</h3>
+              <p className="skill-sub">Detailed campaign pitch decks, planning spreadsheets, and executive reports.</p>
+              <div className="skill-level">
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot full"></span>
+              </div>
             </div>
           </div>
-        </div>
         </div>
       </section>
 
@@ -891,110 +904,110 @@ export default function Home() {
       <section className="audit-section" id="audit">
         <div className="container-custom">
           <div className="audit-intro reveal">
-          <p className="section-eyebrow">Diagnostic Checkup</p>
-          <h2 className="section-title">Interactive Brand <em>Audit</em></h2>
-          <p className="section-subtitle">Select one of Divya's portfolio brands to inspect the diagnostic core issue, strategic gap, and recommendation.</p>
-        </div>
-
-        {/* Audit Tab buttons */}
-        <div style={{ display: "flex", justifyContent: "center", gap: "16px", marginBottom: "36px", flexWrap: "wrap" }} className="reveal">
-          <button
-            onClick={() => setActiveAuditBrand("godrej")}
-            style={{
-              padding: "10px 24px",
-              fontFamily: "var(--font-sans), sans-serif",
-              fontSize: "0.72rem",
-              letterSpacing: "0.15em",
-              textTransform: "uppercase",
-              fontWeight: 600,
-              backgroundColor: activeAuditBrand === "godrej" ? "var(--burgundy)" : "white",
-              color: activeAuditBrand === "godrej" ? "white" : "var(--charcoal)",
-              border: "1px solid var(--blush)",
-              borderRadius: "4px",
-              cursor: "pointer",
-              transition: "all 0.3s ease"
-            }}
-          >
-            Godrej Properties
-          </button>
-          <button
-            onClick={() => setActiveAuditBrand("gaana")}
-            style={{
-              padding: "10px 24px",
-              fontFamily: "var(--font-sans), sans-serif",
-              fontSize: "0.72rem",
-              letterSpacing: "0.15em",
-              textTransform: "uppercase",
-              fontWeight: 600,
-              backgroundColor: activeAuditBrand === "gaana" ? "var(--burgundy)" : "white",
-              color: activeAuditBrand === "gaana" ? "white" : "var(--charcoal)",
-              border: "1px solid var(--blush)",
-              borderRadius: "4px",
-              cursor: "pointer",
-              transition: "all 0.3s ease"
-            }}
-          >
-            Gaana.com
-          </button>
-          <button
-            onClick={() => setActiveAuditBrand("mahindra")}
-            style={{
-              padding: "10px 24px",
-              fontFamily: "var(--font-sans), sans-serif",
-              fontSize: "0.72rem",
-              letterSpacing: "0.15em",
-              textTransform: "uppercase",
-              fontWeight: 600,
-              backgroundColor: activeAuditBrand === "mahindra" ? "var(--burgundy)" : "white",
-              color: activeAuditBrand === "mahindra" ? "white" : "var(--charcoal)",
-              border: "1px solid var(--blush)",
-              borderRadius: "4px",
-              cursor: "pointer",
-              transition: "all 0.3s ease"
-            }}
-          >
-            Club Mahindra
-          </button>
-        </div>
-
-        <div className="audit-board reveal">
-          <div className="audit-header">
-            <h3 className="audit-header-title">
-              {activeAuditBrand === "godrej" && "Madison World × Godrej properties"}
-              {activeAuditBrand === "gaana" && "Gamma Gaana"}
-              {activeAuditBrand === "mahindra" && "Gozoop × Club Mahindra"}
-            </h3>
-            <span className="audit-header-badge">Brand Audit Review</span>
+            <p className="section-eyebrow">Diagnostic Checkup</p>
+            <h2 className="section-title">Interactive Brand <em>Audit</em></h2>
+            <p className="section-subtitle">Select one of Divya's portfolio brands to inspect the diagnostic core issue, strategic gap, and recommendation.</p>
           </div>
-          <div className="audit-body">
-            <div className="audit-grid">
-              <div className="audit-item audit-issue">
-                <div className="audit-item-icon">⚠️</div>
-                <span className="audit-item-type">Core Issue</span>
-                <h4 className="audit-item-title">Diagnostic Bottleneck</h4>
-                <p className="audit-item-desc">{auditGaps[activeAuditBrand].issue}</p>
-              </div>
-              <div className="audit-item audit-gap">
-                <div className="audit-item-icon">🧩</div>
-                <span className="audit-item-type">Strategic Gap</span>
-                <h4 className="audit-item-title">System Misalignment</h4>
-                <p className="audit-item-desc">{auditGaps[activeAuditBrand].gap}</p>
-              </div>
-              <div className="audit-item audit-oppo">
-                <div className="audit-item-icon">💡</div>
-                <span className="audit-item-type">Opportunity</span>
-                <h4 className="audit-item-title">Avenue for Lift</h4>
-                <p className="audit-item-desc">{auditGaps[activeAuditBrand].oppo}</p>
-              </div>
-              <div className="audit-item audit-reco">
-                <div className="audit-item-icon">🎯</div>
-                <span className="audit-item-type">Recommendation</span>
-                <h4 className="audit-item-title">Strategic Response</h4>
-                <p className="audit-item-desc">{auditGaps[activeAuditBrand].reco}</p>
+
+          {/* Audit Tab buttons */}
+          <div style={{ display: "flex", justifyContent: "center", gap: "16px", marginBottom: "36px", flexWrap: "wrap" }} className="reveal">
+            <button
+              onClick={() => setActiveAuditBrand("godrej")}
+              style={{
+                padding: "10px 24px",
+                fontFamily: "var(--font-sans), sans-serif",
+                fontSize: "0.72rem",
+                letterSpacing: "0.15em",
+                textTransform: "uppercase",
+                fontWeight: 600,
+                backgroundColor: activeAuditBrand === "godrej" ? "var(--burgundy)" : "white",
+                color: activeAuditBrand === "godrej" ? "white" : "var(--charcoal)",
+                border: "1px solid var(--blush)",
+                borderRadius: "4px",
+                cursor: "pointer",
+                transition: "all 0.3s ease"
+              }}
+            >
+              Godrej Properties
+            </button>
+            <button
+              onClick={() => setActiveAuditBrand("gaana")}
+              style={{
+                padding: "10px 24px",
+                fontFamily: "var(--font-sans), sans-serif",
+                fontSize: "0.72rem",
+                letterSpacing: "0.15em",
+                textTransform: "uppercase",
+                fontWeight: 600,
+                backgroundColor: activeAuditBrand === "gaana" ? "var(--burgundy)" : "white",
+                color: activeAuditBrand === "gaana" ? "white" : "var(--charcoal)",
+                border: "1px solid var(--blush)",
+                borderRadius: "4px",
+                cursor: "pointer",
+                transition: "all 0.3s ease"
+              }}
+            >
+              Gaana.com
+            </button>
+            <button
+              onClick={() => setActiveAuditBrand("mahindra")}
+              style={{
+                padding: "10px 24px",
+                fontFamily: "var(--font-sans), sans-serif",
+                fontSize: "0.72rem",
+                letterSpacing: "0.15em",
+                textTransform: "uppercase",
+                fontWeight: 600,
+                backgroundColor: activeAuditBrand === "mahindra" ? "var(--burgundy)" : "white",
+                color: activeAuditBrand === "mahindra" ? "white" : "var(--charcoal)",
+                border: "1px solid var(--blush)",
+                borderRadius: "4px",
+                cursor: "pointer",
+                transition: "all 0.3s ease"
+              }}
+            >
+              Club Mahindra
+            </button>
+          </div>
+
+          <div className="audit-board reveal">
+            <div className="audit-header">
+              <h3 className="audit-header-title">
+                {activeAuditBrand === "godrej" && "Madison World × Godrej properties"}
+                {activeAuditBrand === "gaana" && "Gamma Gaana"}
+                {activeAuditBrand === "mahindra" && "Gozoop × Club Mahindra"}
+              </h3>
+              <span className="audit-header-badge">Brand Audit Review</span>
+            </div>
+            <div className="audit-body">
+              <div className="audit-grid">
+                <div className="audit-item audit-issue">
+                  <div className="audit-item-icon">⚠️</div>
+                  <span className="audit-item-type">Core Issue</span>
+                  <h4 className="audit-item-title">Diagnostic Bottleneck</h4>
+                  <p className="audit-item-desc">{auditGaps[activeAuditBrand].issue}</p>
+                </div>
+                <div className="audit-item audit-gap">
+                  <div className="audit-item-icon">🧩</div>
+                  <span className="audit-item-type">Strategic Gap</span>
+                  <h4 className="audit-item-title">System Misalignment</h4>
+                  <p className="audit-item-desc">{auditGaps[activeAuditBrand].gap}</p>
+                </div>
+                <div className="audit-item audit-oppo">
+                  <div className="audit-item-icon">💡</div>
+                  <span className="audit-item-type">Opportunity</span>
+                  <h4 className="audit-item-title">Avenue for Lift</h4>
+                  <p className="audit-item-desc">{auditGaps[activeAuditBrand].oppo}</p>
+                </div>
+                <div className="audit-item audit-reco">
+                  <div className="audit-item-icon">🎯</div>
+                  <span className="audit-item-type">Recommendation</span>
+                  <h4 className="audit-item-title">Strategic Response</h4>
+                  <p className="audit-item-desc">{auditGaps[activeAuditBrand].reco}</p>
+                </div>
               </div>
             </div>
           </div>
-        </div>
         </div>
       </section>
 
@@ -1002,51 +1015,51 @@ export default function Home() {
       <section className="timeline-section" id="timeline">
         <div className="container-custom">
           <div className="reveal">
-          <p className="section-eyebrow">Professional History</p>
-          <h2 className="section-title">The Career <em>Timeline</em></h2>
-          <p className="section-subtitle">Tracing my path through leading agencies, digital strategies, and client-side campaigns.</p>
-        </div>
-
-        <div className="timeline">
-          <div className="timeline-item reveal">
-            <div className="timeline-dot"></div>
-            <span className="timeline-date">2023 — Present</span>
-            <h3 className="timeline-role">Planning Manager</h3>
-            <div className="timeline-company">Madison World</div>
-            <p className="timeline-story">Directing digital initiatives and multi-market communications for Godrej Properties. Standardizing guidelines across regional sub-offices to unify branding and boost conversion rates.</p>
-            <div className="timeline-tags">
-              <span className="timeline-tag">Brand Communication</span>
-              <span className="timeline-tag">Campaign Strategy</span>
-              <span className="timeline-tag">Influencer Strategy</span>
-            </div>
+            <p className="section-eyebrow">Professional History</p>
+            <h2 className="section-title">The Career <em>Timeline</em></h2>
+            <p className="section-subtitle">Tracing my path through leading agencies, digital strategies, and client-side campaigns.</p>
           </div>
 
-          <div className="timeline-item reveal">
-            <div className="timeline-dot"></div>
-            <span className="timeline-date">2021 — 2023</span>
-            <h3 className="timeline-role">Social Media &amp; Content Strategist</h3>
-            <div className="timeline-company">Gamma Gaana</div>
-            <p className="timeline-story">Managed daily content streams, real-time trend monitoring, and active music-streaming engagement challenges that drove a major YoY comments expansion.</p>
-            <div className="timeline-tags">
-              <span className="timeline-tag">Content Direction</span>
-              <span className="timeline-tag">Trend Analysis</span>
-              <span className="timeline-tag">Audience Retention</span>
+          <div className="timeline">
+            <div className="timeline-item reveal">
+              <div className="timeline-dot"></div>
+              <span className="timeline-date">2023 — Present</span>
+              <h3 className="timeline-role">Media Planning Manager</h3>
+              <div className="timeline-company">Madison World</div>
+              <p className="timeline-story">Directing digital initiatives and multi-market communications for Godrej Properties. Standardizing guidelines across regional sub-offices to unify branding and boost conversion rates.</p>
+              <div className="timeline-tags">
+                <span className="timeline-tag">Brand Communication</span>
+                <span className="timeline-tag">Campaign Strategy</span>
+                <span className="timeline-tag">Influencer Strategy</span>
+              </div>
             </div>
-          </div>
 
-          <div className="timeline-item reveal">
-            <div className="timeline-dot"></div>
-            <span className="timeline-date">2020 — 2021</span>
-            <h3 className="timeline-role">Digital Communication Lead</h3>
-            <div className="timeline-company">Gozoop Group</div>
-            <p className="timeline-story">Led online brand reputation management for Club Mahindra. Formed empathetic feedback response SLA guidelines and coordinated travel influencer programs.</p>
-            <div className="timeline-tags">
-              <span className="timeline-tag">Brand Reputation</span>
-              <span className="timeline-tag">Influencer Sourcing</span>
-              <span className="timeline-tag">Crisis PR</span>
+            <div className="timeline-item reveal">
+              <div className="timeline-dot"></div>
+              <span className="timeline-date">2021 — 2023</span>
+              <h3 className="timeline-role">Social Media &amp; Content Strategist</h3>
+              <div className="timeline-company">Gamma Gaana</div>
+              <p className="timeline-story">Managed daily content streams, real-time trend monitoring, and active music-streaming engagement challenges that drove a major YoY comments expansion.</p>
+              <div className="timeline-tags">
+                <span className="timeline-tag">Content Direction</span>
+                <span className="timeline-tag">Trend Analysis</span>
+                <span className="timeline-tag">Audience Retention</span>
+              </div>
+            </div>
+
+            <div className="timeline-item reveal">
+              <div className="timeline-dot"></div>
+              <span className="timeline-date">2020 — 2021</span>
+              <h3 className="timeline-role">Brand Reputation Management</h3>
+              <div className="timeline-company">Gozoop Group</div>
+              <p className="timeline-story">Led online brand reputation management for Club Mahindra. Formed empathetic feedback response SLA guidelines and coordinated travel influencer programs.</p>
+              <div className="timeline-tags">
+                <span className="timeline-tag">Brand Reputation</span>
+                <span className="timeline-tag">Influencer Sourcing</span>
+                <span className="timeline-tag">Crisis PR</span>
+              </div>
             </div>
           </div>
-        </div>
         </div>
       </section>
 
@@ -1054,28 +1067,28 @@ export default function Home() {
       <section className="impact-section" id="impact">
         <div className="container-custom">
           <div className="impact-header reveal">
-          <p className="section-eyebrow">Strategic Value</p>
-          <h2 className="section-title">Measurable Brand <em>Impact</em></h2>
-        </div>
+            <p className="section-eyebrow">Strategic Value</p>
+            <h2 className="section-title">Measurable Brand <em style={{ color: "var(--gold)", fontStyle: "italic" }}>Impact</em></h2>
+          </div>
 
-        <div className="impact-grid reveal">
-          <div className="impact-item">
-            <span className="impact-num">5+</span>
-            <span className="impact-label">Regional Markets<br />Coordinated</span>
+          <div className="impact-grid reveal">
+            <div className="impact-item">
+              <span className="impact-num">5+</span>
+              <span className="impact-label">Regional Markets<br />Coordinated</span>
+            </div>
+            <div className="impact-item">
+              <span className="impact-num">+32%</span>
+              <span className="impact-label">Engagement Lift<br />Above Benchmark</span>
+            </div>
+            <div className="impact-item">
+              <span className="impact-num">+35%</span>
+              <span className="impact-label">Online Sentiment<br />Score Lift</span>
+            </div>
+            <div className="impact-item">
+              <span className="impact-num">3×</span>
+              <span className="impact-label">Organic Social Shares<br />Scale-Up</span>
+            </div>
           </div>
-          <div className="impact-item">
-            <span className="impact-num">+32%</span>
-            <span className="impact-label">Engagement Lift<br />Above Benchmark</span>
-          </div>
-          <div className="impact-item">
-            <span className="impact-num">+35%</span>
-            <span className="impact-label">Online Sentiment<br />Score Lift</span>
-          </div>
-          <div className="impact-item">
-            <span className="impact-num">3×</span>
-            <span className="impact-label">Organic Social Shares<br />Scale-Up</span>
-          </div>
-        </div>
         </div>
       </section>
 
