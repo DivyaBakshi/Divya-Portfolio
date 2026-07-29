@@ -378,6 +378,18 @@ export default function Home() {
           <span className="nav-logo-wordmark">Divya Bakshi</span>
           <span className="nav-logo-caret" aria-hidden="true"></span>
         </a>
+
+        {/* Mobile top header green status badge */}
+        <button
+          type="button"
+          className="opportunity-status top-mobile-opportunity-status"
+          onClick={() => setIsOpportunityOpen(true)}
+          aria-label="Open to full-time roles"
+        >
+          <span className="opportunity-status-dot" aria-hidden="true"></span>
+          <span className="top-mobile-status-text">Open to roles</span>
+        </button>
+
         <ul className="nav-links">
           <li><a href="#think">Approach</a></li>
           <li><a href="#campaigns">Work</a></li>
@@ -416,10 +428,6 @@ export default function Home() {
             <a href="#campaigns" style={{ textDecoration: "none", color: "var(--charcoal)", fontSize: "0.85rem", letterSpacing: "0.15em", textTransform: "uppercase", fontWeight: 600 }} onClick={() => setMobileMenuOpen(false)}>Work</a>
             <a href="#desk" style={{ textDecoration: "none", color: "var(--charcoal)", fontSize: "0.85rem", letterSpacing: "0.15em", textTransform: "uppercase", fontWeight: 600 }} onClick={() => setMobileMenuOpen(false)}>Desk</a>
             <a href="#timeline" style={{ textDecoration: "none", color: "var(--charcoal)", fontSize: "0.85rem", letterSpacing: "0.15em", textTransform: "uppercase", fontWeight: 600 }} onClick={() => setMobileMenuOpen(false)}>Journey</a>
-            <button type="button" className="opportunity-status mobile-opportunity-status" onClick={() => { setMobileMenuOpen(false); setIsOpportunityOpen(true); }}>
-              <span className="opportunity-status-dot" aria-hidden="true"></span>
-              Open to full-time roles
-            </button>
             <a href="#contact" style={{ textDecoration: "none", color: "var(--burgundy)", fontSize: "0.85rem", letterSpacing: "0.15em", textTransform: "uppercase", fontWeight: 700 }} onClick={() => setMobileMenuOpen(false)}>Let's Connect</a>
           </div>
         )}
