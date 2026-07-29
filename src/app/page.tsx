@@ -69,6 +69,67 @@ export default function Home() {
   // Active diagnostic audit target
   const [activeAuditBrand, setActiveAuditBrand] = useState<"godrej" | "gaana" | "mahindra">("godrej");
 
+  // Auto-scroll handler for campaign preview boxes on hover (for Gamma Gaana & Gozoop/Club Mahindra)
+  const handleItemMouseEnter = (e: React.MouseEvent<HTMLDivElement>) => {
+    const el = e.currentTarget;
+    const maxScroll = el.scrollHeight - el.clientHeight;
+    if (maxScroll <= 4) return;
+
+    if ((el as any)._animId) cancelAnimationFrame((el as any)._animId);
+    if ((el as any)._delayTimer) clearTimeout((el as any)._delayTimer);
+
+    (el as any)._delayTimer = setTimeout(() => {
+      const startScroll = el.scrollTop;
+      const distance = maxScroll - startScroll;
+      if (distance <= 0) return;
+
+      const duration = Math.max(1600, (distance / 25) * 1000);
+      const startTime = performance.now();
+
+      const step = (now: number) => {
+        const elapsed = now - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        
+        el.scrollTop = startScroll + distance * progress;
+
+        if (progress < 1) {
+          (el as any)._animId = requestAnimationFrame(step);
+        } else {
+          (el as any)._animId = null;
+        }
+      };
+
+      (el as any)._animId = requestAnimationFrame(step);
+    }, 200);
+  };
+
+  const handleItemMouseLeave = (e: React.MouseEvent<HTMLDivElement>) => {
+    const el = e.currentTarget;
+    if ((el as any)._delayTimer) clearTimeout((el as any)._delayTimer);
+    if ((el as any)._animId) cancelAnimationFrame((el as any)._animId);
+
+    if (el.scrollTop <= 0) return;
+
+    const startScroll = el.scrollTop;
+    const duration = Math.min(500, Math.max(250, (startScroll / 60) * 1000));
+    const startTime = performance.now();
+
+    const step = (now: number) => {
+      const elapsed = now - startTime;
+      const progress = Math.min(elapsed / duration, 1);
+      const easeOut = 1 - Math.pow(1 - progress, 2);
+      el.scrollTop = startScroll * (1 - easeOut);
+
+      if (progress < 1) {
+        (el as any)._animId = requestAnimationFrame(step);
+      } else {
+        (el as any)._animId = null;
+      }
+    };
+
+    (el as any)._animId = requestAnimationFrame(step);
+  };
+
   // Campaigns Data
   const campaigns: CaseStudy[] = [
     {
@@ -619,19 +680,35 @@ export default function Home() {
                     const currentSection = camp.brandSections[hoverBrandIndex[camp.id] ?? 0];
                     return (
                       <div className="campaign-preview-grid">
-                        <div className="campaign-preview-item">
+                        <div
+                          className="campaign-preview-item"
+                          onMouseEnter={camp.id !== "godrej" ? handleItemMouseEnter : undefined}
+                          onMouseLeave={camp.id !== "godrej" ? handleItemMouseLeave : undefined}
+                        >
                           <span>Challenge</span>
                           <p>{currentSection.challenge}</p>
                         </div>
-                        <div className="campaign-preview-item">
+                        <div
+                          className="campaign-preview-item"
+                          onMouseEnter={camp.id !== "godrej" ? handleItemMouseEnter : undefined}
+                          onMouseLeave={camp.id !== "godrej" ? handleItemMouseLeave : undefined}
+                        >
                           <span>Approach</span>
                           <p>{currentSection.approach}</p>
                         </div>
-                        <div className="campaign-preview-item">
+                        <div
+                          className="campaign-preview-item"
+                          onMouseEnter={camp.id !== "godrej" ? handleItemMouseEnter : undefined}
+                          onMouseLeave={camp.id !== "godrej" ? handleItemMouseLeave : undefined}
+                        >
                           <span>Execution</span>
                           <p>{currentSection.execution}</p>
                         </div>
-                        <div className="campaign-preview-item">
+                        <div
+                          className="campaign-preview-item"
+                          onMouseEnter={camp.id !== "godrej" ? handleItemMouseEnter : undefined}
+                          onMouseLeave={camp.id !== "godrej" ? handleItemMouseLeave : undefined}
+                        >
                           <span>Outcome</span>
                           <p>{currentSection.outcome}</p>
                         </div>
@@ -639,19 +716,35 @@ export default function Home() {
                     );
                   })() : (
                     <div className="campaign-preview-grid">
-                      <div className="campaign-preview-item">
+                      <div
+                        className="campaign-preview-item"
+                        onMouseEnter={camp.id !== "godrej" ? handleItemMouseEnter : undefined}
+                        onMouseLeave={camp.id !== "godrej" ? handleItemMouseLeave : undefined}
+                      >
                         <span>Challenge</span>
                         <p>{camp.details.challenge}</p>
                       </div>
-                      <div className="campaign-preview-item">
+                      <div
+                        className="campaign-preview-item"
+                        onMouseEnter={camp.id !== "godrej" ? handleItemMouseEnter : undefined}
+                        onMouseLeave={camp.id !== "godrej" ? handleItemMouseLeave : undefined}
+                      >
                         <span>Approach</span>
                         <p>{camp.details.approach}</p>
                       </div>
-                      <div className="campaign-preview-item">
+                      <div
+                        className="campaign-preview-item"
+                        onMouseEnter={camp.id !== "godrej" ? handleItemMouseEnter : undefined}
+                        onMouseLeave={camp.id !== "godrej" ? handleItemMouseLeave : undefined}
+                      >
                         <span>Execution</span>
                         <p>{camp.details.execution}</p>
                       </div>
-                      <div className="campaign-preview-item">
+                      <div
+                        className="campaign-preview-item"
+                        onMouseEnter={camp.id !== "godrej" ? handleItemMouseEnter : undefined}
+                        onMouseLeave={camp.id !== "godrej" ? handleItemMouseLeave : undefined}
+                      >
                         <span>Outcome</span>
                         <p>{camp.details.outcome}</p>
                       </div>
@@ -1158,7 +1251,6 @@ export default function Home() {
                 {activeAuditBrand === "gaana" && "Gamma Gaana"}
                 {activeAuditBrand === "mahindra" && "Gozoop × Club Mahindra"}
               </h3>
-              <span className="audit-header-badge">Brand Audit Review</span>
             </div>
             <div className="audit-body">
               <div className="audit-grid">
@@ -1204,7 +1296,7 @@ export default function Home() {
           <div className="timeline">
             <div className="timeline-item reveal">
               <div className="timeline-dot"></div>
-              <span className="timeline-date">2023 — Present</span>
+              <span className="timeline-date">2024 — Present</span>
               <h3 className="timeline-role">Media Planning Manager</h3>
               <div className="timeline-company">Madison World</div>
               <p className="timeline-story">Directing digital initiatives and multi-market communications for Godrej Properties &amp; Blue Star. Standardizing guidelines across regional sub-offices to unify branding and boost conversion rates.</p>
@@ -1217,7 +1309,7 @@ export default function Home() {
 
             <div className="timeline-item reveal">
               <div className="timeline-dot"></div>
-              <span className="timeline-date">2021 — 2023</span>
+              <span className="timeline-date">2023</span>
               <h3 className="timeline-role">Social Media &amp; Content Strategist</h3>
               <div className="timeline-company">Gamma Gaana</div>
               <p className="timeline-story">Managed daily content streams, real-time trend monitoring, and active music-streaming engagement challenges that drove a major YoY comments expansion.</p>
@@ -1230,10 +1322,10 @@ export default function Home() {
 
             <div className="timeline-item reveal">
               <div className="timeline-dot"></div>
-              <span className="timeline-date">2020 — 2021</span>
+              <span className="timeline-date"> 2021</span>
               <h3 className="timeline-role">Brand Reputation Management</h3>
               <div className="timeline-company">Gozoop Group</div>
-              <p className="timeline-story">Led online brand reputation management for Club Mahindra. Formed empathetic feedback response SLA guidelines and coordinated travel influencer programs.</p>
+              <p className="timeline-story">Managed online brand reputation for Club Mahindra by developing customer-centric response guidelines for customer feedback and coordinating travel influencer collaborations to enhance brand perception and engagement.</p>
               <div className="timeline-tags">
                 <span className="timeline-tag">Brand Reputation</span>
                 <span className="timeline-tag">Influencer Sourcing</span>
