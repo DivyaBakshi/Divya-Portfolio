@@ -2386,7 +2386,6 @@ footer {
   .think-connector { display: none; }
   .think-step { height: auto; min-height: auto; margin: 0; }
   .step-title { min-height: auto; }
-  .case-grid { grid-template-columns: 1fr; }
   .audit-grid { grid-template-columns: 1fr; }
   .modal-header { padding: 40px 28px 28px; }
   .modal-body { padding: 28px; }
@@ -2394,6 +2393,26 @@ footer {
   .opportunity-modal { padding: 42px 28px 28px; }
   .opportunity-modal h2 { font-size: 2.5rem; }
   .opportunity-action { align-items: flex-start; padding: 15px; line-height: 1.45; }
+  .campaign-watermark {
+    font-size: clamp(2.2rem, 9.5vw, 3rem);
+    left: 14px;
+    right: 14px;
+    max-width: calc(100% - 28px);
+    overflow: hidden;
+  }
+  .campaign-watermark.featured-watermark {
+    font-size: clamp(2.4rem, 10.5vw, 3.2rem);
+    left: 14px;
+    right: 14px;
+    max-width: calc(100% - 28px);
+    overflow: hidden;
+  }
+  .contact-bg-text {
+    font-size: clamp(38px, 13.5vw, 64px);
+    letter-spacing: 0.08em;
+    max-width: 100%;
+    overflow: hidden;
+  }
   footer { flex-direction: column; gap: 12px; text-align: center; padding: 24px; }
 }
 
