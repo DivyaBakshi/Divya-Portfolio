@@ -920,18 +920,45 @@ export default function Home() {
                     <div className="post-engagement">
                       <span>❤ 1,840 likes</span>
                       <span>💬 120 comments</span>
+                      <span>🔖 Save</span>
                     </div>
+                  </div>
+
+                  {/* Secondary Feed Content to eliminate bottom emptiness */}
+                  <div className="phone-post-second">
+                    <div className="post-header">
+                      <div className="post-avatar avatar-mini"></div>
+                      <div>
+                        <div className="post-user">brand_insights</div>
+                        <div className="post-time">2h ago</div>
+                      </div>
+                    </div>
+                    <p className="post-caption-mini">High-performing content turns passive viewers into active community advocates.</p>
+                    <div className="post-tags-mini">#BrandStrategy #AudienceFirst</div>
+                  </div>
+
+                  {/* App Bottom Navigation Bar */}
+                  <div className="phone-bottom-nav">
+                    <span className="nav-icon active">🏠</span>
+                    <span className="nav-icon">🔍</span>
+                    <span className="nav-icon">✨</span>
+                    <span className="nav-icon">💬</span>
+                    <span className="nav-icon">👤</span>
                   </div>
                 </div>
                 <div className="floating-card float-right">
-                  <div className="float-label">Insight Lifts</div>
+                  <div className="float-text-group">
+                    <div className="float-label">Insight Lifts</div>
+                    <div className="float-lbl">Engagement Rate</div>
+                  </div>
                   <div className="float-val">+42%</div>
-                  <div className="float-lbl">Engagement Rate</div>
                 </div>
                 <div className="floating-card float-left">
-                  <div className="float-label">Audience Focus</div>
+                  <div className="float-text-group">
+                    <div className="float-label">Audience Focus</div>
+                    <div className="float-lbl">Platform Natives</div>
+                  </div>
                   <div className="float-val">Gen Z</div>
-                  <div className="float-lbl">Platform Natives</div>
                 </div>
               </div>
             </div>

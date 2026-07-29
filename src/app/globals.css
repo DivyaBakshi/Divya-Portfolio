@@ -18,13 +18,17 @@
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  overscroll-behavior-y: none;
+}
 
 body {
   font-family: var(--font-sans), 'Manrope', sans-serif;
   background: var(--warm-white);
   color: var(--charcoal);
   overflow-x: hidden;
+  overscroll-behavior-y: none;
 }
 
 /* CONTAINER UTILITY */
@@ -1479,6 +1483,46 @@ section { position: relative; }
   display: flex; gap: 12px; margin-top: 8px;
   font-size: 0.6rem; color: #999;
 }
+.phone-post-second {
+  background: #FFFFFF;
+  padding: 10px 14px;
+  border-top: 6px solid #F5F3F0;
+  flex: 1;
+}
+.avatar-mini {
+  width: 20px; height: 20px;
+  background: linear-gradient(135deg, var(--gold), var(--burgundy));
+}
+.post-caption-mini {
+  font-size: 0.58rem;
+  color: #555;
+  line-height: 1.4;
+  margin-top: 6px;
+}
+.post-tags-mini {
+  font-size: 0.52rem;
+  color: var(--gold);
+  font-weight: 600;
+  margin-top: 4px;
+  letter-spacing: 0.05em;
+}
+.phone-bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 8px 12px;
+  background: #FFFFFF;
+  border-top: 1px solid #EAEAEA;
+  margin-top: auto;
+}
+.nav-icon {
+  font-size: 0.72rem;
+  opacity: 0.45;
+  transition: opacity 0.2s;
+}
+.nav-icon.active {
+  opacity: 1;
+}
 .floating-card {
   position: absolute;
   background: rgba(255, 255, 255, 0.95);
@@ -1493,12 +1537,17 @@ section { position: relative; }
   z-index: 10;
 }
 .float-right {
-  right: -95px; top: 70px;
-  width: 160px;
+  right: -150px; top: 40px;
+  width: 155px;
 }
 .float-left {
-  left: -85px; bottom: 90px;
-  width: 150px;
+  left: -150px; bottom: 50px;
+  width: 155px;
+}
+.float-text-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
 }
 .float-label {
   font-size: 0.55rem; letter-spacing: 0.2em; text-transform: uppercase;
@@ -2101,7 +2150,7 @@ footer {
       "content";
     gap: 32px;
   }
-  .hero { min-height: auto; }
+  .hero { min-height: auto; overflow: hidden; }
   .hero-header-group {
     padding: 20px 40px 0;
     text-align: left;
@@ -2115,11 +2164,13 @@ footer {
     padding: 0 40px 20px;
     justify-content: center;
   }
-  .collage { width: 540px; height: 570px; }
-  .collage-portrait { width: 390px; height: 470px; }
-  .portrait-label { bottom: 66px; }
-  .card-social { bottom: 14px; }
-  .card-note { bottom: 42px; }
+  .collage { width: 480px; height: 500px; }
+  .collage-portrait { width: 340px; height: 410px; top: 10px; }
+  .portrait-label { bottom: 72px; }
+  .card-analytics { top: 20px; left: -12px; width: 150px; }
+  .card-strategy { top: 40px; right: -12px; width: 150px; }
+  .card-social { bottom: 24px; left: -8px; width: 150px; }
+  .card-note { bottom: 38px; right: -12px; width: 150px; }
   .campaigns-grid { grid-template-columns: 1fr; }
   .campaign-card.featured { grid-row: span 1; }
   .psychology-grid { grid-template-columns: 1fr; }
@@ -2144,45 +2195,141 @@ footer {
   }
   
   .hero-header-group {
-    padding: 10px 24px 0;
+    padding: 10px 20px 0;
   }
   .hero-content-group {
-    padding: 0 24px 40px;
+    padding: 0 20px 40px;
   }
   .hero-collage-group {
     display: flex;
-    padding: 0 24px 16px;
+    padding: 10px 4px 20px;
     justify-content: center;
+    overflow: hidden;
+    width: 100%;
   }
-  .hero-eyebrow { font-size: 0.6rem; letter-spacing: 0.22em; margin-bottom: 18px; gap: 10px; }
+  .hero-eyebrow { font-size: 0.6rem; letter-spacing: 0.22em; margin-bottom: 14px; gap: 10px; }
   .hero-eyebrow::before, .hero-eyebrow::after { width: 24px; }
-  .hero-headline { font-size: clamp(2.8rem, 13vw, 4rem); line-height: 1.04; margin-bottom: 24px; }
-  .hero-tags { gap: 7px; margin-bottom: 24px; }
+  .hero-headline { font-size: clamp(2.3rem, 9.5vw, 3.4rem); line-height: 1.06; margin-bottom: 20px; word-break: break-word; }
+  .hero-tags { gap: 6px; margin-bottom: 20px; flex-wrap: wrap; }
   .hero-tag { font-size: 0.58rem; padding: 5px 10px; }
-  .hero-para { font-size: 0.9rem; line-height: 1.75; margin-bottom: 30px; }
-  .hero-ctas { gap: 10px; }
-  .btn-primary, .btn-outline { flex: 1 1 100%; text-align: center; padding: 14px 18px; }
-  .collage { width: min(100%, 390px); height: 440px; }
-  .collage-portrait { top: 0; width: 286px; height: 344px; border-radius: 8px; }
-  .portrait-label { bottom: 50px; min-width: 164px; padding: 9px 14px; font-size: 0.56rem; }
-  .collage-card { padding: 10px 12px; border-radius: 7px; }
-  .card-analytics { top: 16px; left: -2px; width: 128px; }
-  .card-analytics .card-label { font-size: 0.48rem; margin-bottom: 5px; }
-  .card-analytics .card-value { font-size: 1.45rem; }
-  .card-analytics .card-change { font-size: 0.52rem; }
-  .mini-bar-chart { height: 20px; margin-top: 6px; }
-  .mini-bar { width: 8px; }
-  .card-strategy { top: 42px; right: -2px; width: 132px; }
-  .card-strategy .sticky-label { font-size: 0.48rem; margin-bottom: 4px; }
-  .card-strategy .sticky-text { font-size: 0.69rem; line-height: 1.35; }
-  .card-social { bottom: 0; left: 4px; width: 142px; }
-  .card-social .social-handle { font-size: 0.52rem; margin-bottom: 3px; }
-  .social-metric { margin-top: 4px; }
-  .social-metric-val { font-size: 1rem; }
-  .social-metric-lbl { font-size: 0.42rem; letter-spacing: 0.08em; }
-  .card-note { bottom: 12px; right: 2px; width: 132px; }
-  .card-note .note-tag { font-size: 0.45rem; margin-bottom: 3px; }
-  .card-note p { font-size: 0.68rem; line-height: 1.38; }
+  .hero-para { font-size: 0.88rem; line-height: 1.65; margin-bottom: 24px; }
+  .hero-ctas { gap: 10px; flex-direction: column; width: 100%; }
+  .btn-primary, .btn-outline { width: 100%; text-align: center; justify-content: center; padding: 13px 18px; }
+
+  /* Precision Mobile Hero Collage - Pixel Perfect Match to Reference Image 1 */
+  .collage { width: 100%; max-width: 350px; height: 365px; position: relative; margin: 0 auto; }
+  .collage-portrait { top: 8px; left: 50%; transform: translateX(-50%); width: 246px; height: 300px; border-radius: 12px; box-shadow: 0 14px 36px rgba(59, 42, 38, 0.16); }
+  .portrait-label { top: 292px; bottom: auto; left: 50%; transform: translateX(-50%); min-width: auto; padding: 5px 10px; font-size: 0.48rem; letter-spacing: 0.14em; z-index: 10; box-shadow: 0 6px 18px rgba(48, 12, 21, 0.32); }
+  .collage-card { padding: 8px 10px; border-radius: 8px; box-shadow: 0 8px 24px rgba(59,42,38,0.14); z-index: 6; }
+  
+  .card-analytics { top: 0px; left: -14px; right: auto; bottom: auto; width: 118px; transform: rotate(-2deg); }
+  .card-analytics .card-label { font-size: 0.44rem; letter-spacing: 0.12em; margin-bottom: 3px; }
+  .card-analytics .card-value { font-size: 1.25rem; }
+  .card-analytics .card-change { font-size: 0.46rem; margin-top: 2px; }
+  .mini-bar-chart { height: 16px; margin-top: 4px; gap: 2px; }
+  .mini-bar { width: 6px; }
+
+  .card-strategy { top: 18px; right: -14px; left: auto; bottom: auto; width: 124px; transform: rotate(2deg); }
+  .card-strategy .sticky-label { font-size: 0.44rem; letter-spacing: 0.12em; margin-bottom: 3px; }
+  .card-strategy .sticky-text { font-size: 0.65rem; line-height: 1.3; }
+
+  .card-social { top: 285px; bottom: auto; left: -22px; right: auto; width: 136px; transform: rotate(-1.5deg); }
+  .card-social .social-handle { font-size: 0.48rem; margin-bottom: 2px; }
+  .social-metric { margin-top: 3px; }
+  .social-metric-val { font-size: 0.88rem; }
+  .social-metric-lbl { font-size: 0.38rem; letter-spacing: 0.04em; }
+
+  .card-note { top: 275px; bottom: auto; right: -22px; left: auto; width: 126px; transform: rotate(1.5deg); }
+  .card-note .note-tag { font-size: 0.44rem; margin-bottom: 2px; }
+  .card-note p { font-size: 0.64rem; line-height: 1.3; }
+
+  /* Translation Matrix / Phone Mockup Mobile Optimization */
+  .psychology-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .content-mockup {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    overflow: visible;
+    padding: 10px 0;
+  }
+  .phone-mockup {
+    width: 240px;
+    margin: 0 auto;
+    position: relative;
+    padding: 16px;
+    border-radius: 36px;
+    box-shadow: 0 32px 80px rgba(59,42,38,0.25);
+    transform: scale(0.92);
+    transform-origin: center center;
+  }
+  .phone-screen {
+    height: 420px;
+    border-radius: 26px;
+    overflow: hidden;
+    background: white;
+    display: flex;
+    flex-direction: column;
+  }
+  .phone-post {
+    padding: 12px 14px 10px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .post-header {
+    padding: 0;
+    margin-bottom: 8px;
+  }
+  .post-image-placeholder {
+    height: 120px;
+    margin-bottom: 8px;
+  }
+  .post-caption {
+    font-size: 0.63rem;
+    line-height: 1.45;
+  }
+  .phone-post-second {
+    padding: 10px 14px;
+    border-top: 5px solid #F5F3F0;
+    flex: 1;
+  }
+  .floating-card {
+    position: absolute;
+    padding: 8px 10px;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(59,42,38,0.16);
+    background: rgba(255, 255, 255, 0.97);
+    border: 1px solid rgba(232, 215, 209, 0.85);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    z-index: 10;
+  }
+  .float-right {
+    right: -86px;
+    left: auto;
+    top: 60px;
+    bottom: auto;
+    width: 98px;
+  }
+  .float-left {
+    left: -86px;
+    right: auto;
+    top: 260px;
+    bottom: auto;
+    width: 98px;
+  }
+  .float-text-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+  .float-label { font-size: 0.42rem; letter-spacing: 0.1em; margin-bottom: 1px; font-weight: 700; color: var(--gold); }
+  .float-val { font-size: 1.1rem; line-height: 1.1; font-weight: 700; color: var(--burgundy); }
+  .float-lbl { font-size: 0.44rem; color: var(--text-light); }
+
   .desk-board { grid-template-columns: 1fr 1fr; }
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .impact-grid { grid-template-columns: 1fr 1fr; }
@@ -2201,16 +2348,21 @@ footer {
   footer { flex-direction: column; gap: 12px; text-align: center; padding: 24px; }
 }
 
-@media (max-width: 390px) {
-  .hero-header-group { padding-left: 20px; padding-right: 20px; }
-  .hero-content-group { padding-left: 20px; padding-right: 20px; }
-  .hero-collage-group { padding-left: 20px; padding-right: 20px; }
-  .collage { width: 350px; max-width: 100%; height: 400px; }
-  .collage-portrait { width: 258px; height: 310px; }
-  .card-analytics { left: 0; width: 120px; }
-  .card-strategy { right: 0; width: 124px; }
-  .card-social { width: 134px; }
-  .card-note { width: 124px; }
+@media (max-width: 370px) {
+  .hero-header-group { padding-left: 14px; padding-right: 14px; }
+  .hero-content-group { padding-left: 14px; padding-right: 14px; }
+  .hero-collage-group { padding-left: 4px; padding-right: 4px; }
+  .collage { width: 100%; max-width: 310px; height: 335px; }
+  .collage-portrait { width: 220px; height: 265px; top: 6px; }
+  .portrait-label { top: 256px; bottom: auto; padding: 5px 8px; font-size: 0.45rem; letter-spacing: 0.12em; min-width: auto; z-index: 10; }
+  .card-analytics { top: 0; left: -10px; width: 104px; padding: 6px 8px; }
+  .card-strategy { top: 14px; right: -10px; width: 108px; padding: 6px 8px; }
+  .card-social { top: 250px; bottom: auto; left: -14px; width: 120px; padding: 6px 8px; }
+  .card-note { top: 242px; bottom: auto; right: -14px; width: 112px; padding: 6px 8px; }
+
+  .phone-mockup { transform: scale(0.84); }
+  .float-right { right: -80px; width: 92px; top: 55px; }
+  .float-left { left: -80px; width: 92px; top: 240px; }
 }
 
 /* TEXTURE */
