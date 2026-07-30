@@ -89,7 +89,7 @@ export default function Home() {
       const step = (now: number) => {
         const elapsed = now - startTime;
         const progress = Math.min(elapsed / duration, 1);
-        
+
         el.scrollTop = startScroll + distance * progress;
 
         if (progress < 1) {
@@ -581,7 +581,7 @@ export default function Home() {
           <div className="reveal">
             <p className="section-eyebrow">Campaign Stories</p>
             <h2 className="section-title">Work That<br /><em>Moved</em> Brands Forward</h2>
-            <p className="section-subtitle">Not projects. Stories. Each one driven by a real challenge, a strategic approach, and a measurable outcome.</p>
+            <p className="section-subtitle">Where every challenge becomes an opportunity to think, create, and deliver impact.</p>
           </div>
 
           <div className="campaigns-grid">
@@ -870,7 +870,7 @@ export default function Home() {
           <div className="think-header reveal">
             <p className="section-eyebrow">My Methodology</p>
             <h2 className="section-title">How I Think Like<br />a <em>Brand Strategist</em></h2>
-            <p className="section-subtitle">Strategy without creativity is a blueprint. Creativity without strategy is art. I bridge both — starting with the audience and ending with impact.</p>
+            <p className="section-subtitle">Strategy without creativity is a blueprint. Creativity without strategy is art.<br />I bridge both starting with the audience and ending with impact.</p>
           </div>
 
           <div className="think-flow">
@@ -908,7 +908,7 @@ export default function Home() {
           <div className="reveal">
             <p className="section-eyebrow">Translation Matrix</p>
             <h2 className="section-title">What Brands Need vs<br />What I <em>Build</em></h2>
-            <p className="section-subtitle">Splitting common advertising problems with client-side consumer content solutions.</p>
+            <p className="section-subtitle">Where advertising challenges become opportunities to create content that connects.</p>
           </div>
 
           <div className="psychology-grid">
@@ -1116,7 +1116,11 @@ export default function Home() {
 
           <div className="skills-grid">
             <div className="skill-card reveal reveal-delay-1">
-              <span className="skill-icon">💼</span>
+              <span className="skill-icon">
+                <svg width="36" height="36" viewBox="0 0 100 100" fill="none" aria-label="Meta Business Suite">
+                  <path fill="#0081FB" d="M74.1 28.5c-5.9 0-10.8 3.2-15.4 8.8-4.4-5.4-9.4-8.8-15.6-8.8-12.5 0-22.1 10-22.1 22.8 0 12.6 9.6 22.2 21.6 22.2 6.6 0 11.7-3.5 16.2-9.3 4.4 5.7 9.4 9.3 15.5 9.3 12.2 0 22-9.7 22-22.5 0-12.6-9.9-22.5-22.2-22.5zm-31.5 34.7c-7.2 0-12.8-5.5-12.8-12.2 0-6.8 5.6-12.2 12.8-12.2 4.9 0 8.9 3.1 12.8 8.4l-7.6 9.3c-1.6-2.3-3.4-3.7-5.4-3.7-2.2 0-3.8 1.6-3.8 3.9 0 2.3 1.6 3.9 3.8 3.9 1.7 0 3.3-1.1 4.7-2.9l7.6 9.3c-3.6 3.9-7.6-3.8-12.1-3.8zm31.5 0c-5.2 0-9.2-3.4-13.1-8.9l7.6-9.3c1.6 2.3 3.5 3.8 5.5 3.8 2.2 0 3.8-1.6 3.8-3.9 0-2.3-1.6-3.9-3.8-3.9-1.7 0-3.3 1.1-4.7 2.9l-7.6-9.3c3.6-3.8 7.6 4.2 12.3 4.2 7.2 0 12.8 5.5 12.8 12.2 0 6.7-5.6 12.2-12.8 12.2z"/>
+                </svg>
+              </span>
               <h3 className="skill-name">Meta Business Suite</h3>
               <p className="skill-sub">Ad planning, budget allocation, segment targets, and Campaign Management.</p>
               <div className="skill-level">
@@ -1129,7 +1133,13 @@ export default function Home() {
             </div>
 
             <div className="skill-card reveal reveal-delay-2">
-              <span className="skill-icon">📊</span>
+              <span className="skill-icon">
+                <svg width="36" height="36" viewBox="0 0 100 100" fill="none" aria-label="Google Ads & Analytics">
+                  <path fill="#4285F4" d="M21.5 69.5 L46.5 26.2 C49.2 21.5 55.2 19.9 59.9 22.6 C64.6 25.3 66.2 31.3 63.5 36 L38.5 79.3 C35.8 84 29.8 85.6 25.1 82.9 C20.4 80.2 18.8 74.2 21.5 69.5 Z"/>
+                  <path fill="#FBBC04" d="M78.5 69.5 L53.5 26.2 C50.8 21.5 44.8 19.9 40.1 22.6 C35.4 25.3 33.8 31.3 36.5 36 L61.5 79.3 C64.2 84 70.2 85.6 74.9 82.9 C79.6 80.2 81.2 74.2 78.5 69.5 Z"/>
+                  <circle cx="28.5" cy="74.5" r="11.5" fill="#34A853"/>
+                </svg>
+              </span>
               <h3 className="skill-name">Google Ads &amp; Analytics</h3>
               <p className="skill-sub">Search & Display campaigns, keyword modeling, traffic analytics, and tracking dashboards.</p>
               <div className="skill-level">
@@ -1142,7 +1152,13 @@ export default function Home() {
             </div>
 
             <div className="skill-card reveal reveal-delay-3">
-              <span className="skill-icon">🎯</span>
+              <span className="skill-icon">
+                <svg width="36" height="36" viewBox="0 0 100 100" fill="none" aria-label="DV360">
+                  <path fill="#4285F4" d="M15 25 C15 19.477 19.477 15 25 15 L55 15 C66.046 15 75 23.954 75 35 C75 46.046 66.046 55 55 55 L25 55 C19.477 55 15 50.523 15 45 Z"/>
+                  <path fill="#0F9D58" d="M45 45 C45 39.477 49.477 35 55 35 L85 35 C90.523 35 95 39.477 95 45 L95 75 C95 80.523 90.523 85 85 85 L55 85 C44.046 85 35 76.046 35 65 Z"/>
+                  <polygon fill="#FFFFFF" points="40,30 60,40 40,50"/>
+                </svg>
+              </span>
               <h3 className="skill-name">DV360</h3>
               <p className="skill-sub">Programmatic media buying, audience targeting, campaign execution, and video strategy.</p>
               <div className="skill-level">
@@ -1155,7 +1171,11 @@ export default function Home() {
             </div>
 
             <div className="skill-card reveal reveal-delay-4">
-              <span className="skill-icon">☁</span>
+              <span className="skill-icon">
+                <svg width="36" height="36" viewBox="0 0 100 100" fill="none" aria-label="Salesforce">
+                  <path fill="#00A1E0" d="M40.8 24c4.8-5.2 11.8-8.4 19.5-8.4 12.8 0 23.4 9.2 25.5 21.5 5.8 2 10 7.5 10 14 0 7.9-6.4 14.3-14.3 14.3h-1.7c-2.1 11.1-11.8 19.4-23.5 19.4-8.3 0-15.6-4.2-20-10.6-3.3 3.3-7.9 5.4-12.9 5.4-9.7 0-17.6-7.9-17.6-17.6 0-7.3 4.5-13.5 10.9-16.2-1-2.6-1.6-5.4-1.6-8.3 0-11.1 9-20.1 20.1-20.1 2 0 3.9.3 5.6.9z"/>
+                </svg>
+              </span>
               <h3 className="skill-name">Salesforce</h3>
               <p className="skill-sub">Profiling customer segments, journey mapping, and lead nurturing pipelines.</p>
               <div className="skill-level">
@@ -1168,7 +1188,13 @@ export default function Home() {
             </div>
 
             <div className="skill-card reveal reveal-delay-5">
-              <span className="skill-icon">🌐</span>
+              <span className="skill-icon">
+                <svg width="36" height="36" viewBox="0 0 100 100" fill="none" aria-label="GWI">
+                  <rect width="100" height="100" rx="20" fill="#0D0E15"/>
+                  <path fill="#5334F5" d="M22 30h23c13 0 22 8 22 20s-9 20-22 20H22V30zm12 10v20h10c7 0 11-4 11-10s-4-10-11-10H34z"/>
+                  <circle cx="76" cy="65" r="7" fill="#FF5E36"/>
+                </svg>
+              </span>
               <h3 className="skill-name">GWI</h3>
               <p className="skill-sub">Global consumer insights, audience profiling, trend analysis, and market research.</p>
               <div className="skill-level">
@@ -1181,7 +1207,12 @@ export default function Home() {
             </div>
 
             <div className="skill-card reveal reveal-delay-6">
-              <span className="skill-icon">⚡</span>
+              <span className="skill-icon">
+                <svg width="36" height="36" viewBox="0 0 100 100" fill="none" aria-label="Zapier">
+                  <rect width="100" height="100" rx="20" fill="#FF4A00"/>
+                  <path fill="#FFFFFF" d="M22 68h56v10H22zm23-48h13L38 58H25zm13 16h17v10H58z"/>
+                </svg>
+              </span>
               <h3 className="skill-name">Zapier</h3>
               <p className="skill-sub">Workflow automations, tool integrations, and automatic pipeline synchronization.</p>
               <div className="skill-level">
@@ -1194,7 +1225,14 @@ export default function Home() {
             </div>
 
             <div className="skill-card reveal reveal-delay-7">
-              <span className="skill-icon">📝</span>
+              <span className="skill-icon">
+                <svg width="36" height="36" viewBox="0 0 100 100" fill="none" aria-label="Microsoft Office">
+                  <rect x="16" y="16" width="31" height="31" fill="#F25022"/>
+                  <rect x="53" y="16" width="31" height="31" fill="#7FBA00"/>
+                  <rect x="16" y="53" width="31" height="31" fill="#00A4EF"/>
+                  <rect x="53" y="53" width="31" height="31" fill="#FFB900"/>
+                </svg>
+              </span>
               <h3 className="skill-name">Microsoft Office</h3>
               <p className="skill-sub">Detailed campaign pitch decks, planning spreadsheets, and executive reports.</p>
               <div className="skill-level">
@@ -1205,6 +1243,25 @@ export default function Home() {
                 <span className="skill-dot full"></span>
               </div>
             </div>
+
+            <div className="skill-card reveal reveal-delay-8">
+              <span className="skill-icon">
+                <svg width="36" height="36" viewBox="0 0 100 100" fill="none" aria-label="Similarweb">
+                  <circle cx="50" cy="50" r="46" fill="#171C28"/>
+                  <path fill="#FF671B" d="M68.5 24C57.45 24 48.5 32.95 48.5 44C48.5 55.05 57.45 64 68.5 64C79.55 64 88.5 55.05 88.5 44C88.5 32.95 79.55 24 68.5 24Z"/>
+                  <path fill="#FFFFFF" d="M48 20C34.75 20 24 30.75 24 44C24 57.25 34.75 68 48 68C50.6 68 53.1 67.58 55.4 66.8C48.5 63.9 43.6 57.1 43.6 49.2C43.6 39.5 50.3 31.4 59.4 29.2C55.9 23.3 49.6 20 48 20Z"/>
+                </svg>
+              </span>
+              <h3 className="skill-name">Similarweb</h3>
+              <p className="skill-sub">Web traffic analytics, digital market intelligence, competitor benchmarking, and traffic sources.</p>
+              <div className="skill-level">
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot filled"></span>
+                <span className="skill-dot"></span>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -1213,9 +1270,9 @@ export default function Home() {
       <section className="audit-section" id="audit">
         <div className="container-custom">
           <div className="audit-intro reveal">
-            <p className="section-eyebrow">Diagnostic Checkup</p>
+            <p className="section-eyebrow">BRAND IN FOCUS</p>
             <h2 className="section-title">Interactive Brand <em>Audit</em></h2>
-            <p className="section-subtitle">Select one of Divya's portfolio brands to inspect the diagnostic core issue, strategic gap, and recommendation.</p>
+            <p className="section-subtitle">Select one of Divya's portfolio brands to inspect the diagnostic core issue,<br /> strategic gap, and recommendation.</p>
           </div>
 
           {/* Audit Tab buttons */}
@@ -1364,7 +1421,7 @@ export default function Home() {
               <div className="timeline-tags">
                 <span className="timeline-tag">Brand Reputation</span>
                 <span className="timeline-tag">Influencer Sourcing</span>
-                <span className="timeline-tag">Crisis PR</span>
+                <span className="timeline-tag">Online Reputation</span>
               </div>
             </div>
           </div>
