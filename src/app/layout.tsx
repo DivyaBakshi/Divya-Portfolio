@@ -29,9 +29,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${cormorant.variable} ${manrope.variable} h-full antialiased`}
+      className={`${cormorant.variable} ${manrope.variable} antialiased`}
     >
-      <body className="min-h-full flex flex-col noise-bg selection:bg-brand-blush selection:text-brand-burgundy bg-brand-ivory text-brand-charcoal lg:cursor-none">
+      <body className="noise-bg selection:bg-brand-blush selection:text-brand-burgundy bg-brand-ivory text-brand-charcoal lg:cursor-none">
         {children}
       </body>
     </html>
